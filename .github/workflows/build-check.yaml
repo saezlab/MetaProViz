@@ -40,6 +40,10 @@ jobs:
       R_BIOC_VERSION: "3.23"
 
     # Only run on push to main/development or scheduled run
+    # NOTE: scheduled runs always run on the default branch (main), so
+    # github.ref is 'refs/heads/main' for them and the second clause below
+    # (schedule && devel) is never true, i.e. the nightly cron never runs.
+    # Left unchanged on purpose until we decide what the schedule should do.
     if: |
       (github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/devel')) ||
       (github.event_name == 'schedule' && github.ref == 'refs/heads/devel')

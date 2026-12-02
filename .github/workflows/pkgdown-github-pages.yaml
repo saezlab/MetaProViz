@@ -20,6 +20,11 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }} #to push results to gh-pages branch!
 
+    # NOTE: scheduled runs always run on the default branch (main), so
+    # github.ref is 'refs/heads/main' for them and the second clause below
+    # (schedule && devel) is never true, i.e. the nightly cron never builds the
+    # site. Left unchanged on purpose until we decide what the schedule should do.
+
     if: |
       (github.event_name == 'push' && github.ref == 'refs/heads/main') ||
       (github.event_name == 'schedule' && github.ref == 'refs/heads/devel')
@@ -31,23 +36,27 @@ jobs:
           apt-get install -y libglpk40 git libxml2-dev libcurl4-openssl-dev libssl-dev libfontconfig1-dev libharfbuzz-dev libfribidi-dev libfreetype6-dev libpng-dev libtiff-dev libjpeg-dev libmagick++-dev cmake rsync
           echo "R_VERSION=`R --version | head -n 1 | awk '{print $3}' | cut -b 1-3`" >> $GITHUB_ENV
           echo "R_LIBS_USER=`Rscript -e 'cat(.libPaths()[1L])'`" >> $GITHUB_ENV
+          echo "BIOC_VERSION=$(Rscript -e 'cat(as.character(BiocManager::version()))')" >> $GITHUB_ENV
 
       - uses: actions/checkout@v4 # goes to gh-pages branch to work there
 
       - uses: r-lib/actions/setup-pandoc@v2 #installs pandoc
 
+      # The Bioconductor version is part of the key: when bioconductor_docker:latest
+      # moves to a new Bioc release on the same R version, a library cached for
+      # the old release must not be restored over the new image's packages.
       - name: Set up R dependency cache
         uses: actions/cache@v4
         with:
           path: ${{ env.R_LIBS_USER }}
-          key: ${{ runner.os }}-r-${{ env.R_VERSION }}
+          key: ${{ runner.os }}-bioc-${{ env.BIOC_VERSION }}-r-${{ env.R_VERSION }}-${{ hashFiles('DESCRIPTION') }}
           restore-keys: |
-            ${{ runner.os }}-r-${{ env.R_VERSION }}
+            ${{ runner.os }}-bioc-${{ env.BIOC_VERSION }}-r-${{ env.R_VERSION }}-
 
       - name: Install pkgdown & OmnipathR
         run: |
-          Rscript -e 'install.packages("remotes")'
-          Rscript -e 'install.packages("pkgdown")'
+          Rscript -e 'options(warn = 2); install.packages("remotes")'
+          Rscript -e 'options(warn = 2); install.packages("pkgdown")'
           Rscript -e "remotes::install_github('saezlab/OmnipathR@devel', force=TRUE)"
 
       - name: Install EnhancedVolcano (not yet in Bioc 3.22)
@@ -61,13 +70,20 @@ jobs:
 
       # ComplexUpset should be installed after ggplot2 to ensure compatibility, especially on Linux/Ubuntu.
       - name: Install latest ggplot2
-        run: Rscript -e 'install.packages("ggplot2", type="source")'
+        run: Rscript -e 'options(warn = 2); install.packages("ggplot2", type="source")'
 
       - name: Install ComplexUpset from source
-        run: Rscript -e 'install.packages("ComplexUpset", type="source")'
+        run: Rscript -e 'options(warn = 2); install.packages("ComplexUpset", type="source")'
 
-      - name: Install MetaProViz from GitHub by remotes
-        run: Rscript -e 'remotes::install_github("saezlab/MetaProViz", dependencies = TRUE)' #we install from GitHub as if we are a random user
+      # Install the checked-out code, so the site is built from exactly the
+      # commit that triggered the run. To install from GitHub instead, the way
+      # a user would, replace the run line with:
+      #   Rscript -e 'remotes::install_github("saezlab/MetaProViz", dependencies = TRUE)'
+      - name: Install MetaProViz from the checked-out source
+        run: Rscript -e 'remotes::install_local(".", dependencies = TRUE, upgrade = "never", force = TRUE)'
+
+      - name: Check that MetaProViz is installed
+        run: Rscript -e 'library(MetaProViz); print(packageVersion("MetaProViz"))'
 
       - name: Build pkgdown site
         run: pkgdown::build_site_github_pages(new_process = FALSE, install = FALSE)
