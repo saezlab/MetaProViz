@@ -63,6 +63,19 @@ jobs:
         run: |
           Rscript -e 'remotes::install_github("kevinblighe/EnhancedVolcano")'
 
+      # TEMPORARY WORKAROUND: decoupleR fails its tests on the Bioc 3.24 builder,
+      # so it is missing from the Bioc package repository, and cosmosR (which
+      # imports it) and therefore MetaProViz cannot be installed from there.
+      # Install both from Bioconductor's git (release branch matching the
+      # installed Bioc version) until decoupleR is back in the repository, then
+      # remove this step. Not install_bioc("release/..."): remotes fails to
+      # resolve "release" ("EXPR must be a length 1 vector"). Not GitHub:
+      # decoupleR's GitHub master is outdated.
+      - name: Install decoupleR & cosmosR from Bioconductor git (missing from Bioc repo)
+        run: |
+          Rscript -e 'ref <- paste0("RELEASE_", sub(".", "_", as.character(BiocManager::version()), fixed = TRUE)); remotes::install_git(paste0("https://git.bioconductor.org/packages/", c("decoupleR", "cosmosR")), ref = ref)'
+          Rscript -e 'for (p in c("decoupleR", "cosmosR")) if (!requireNamespace(p, quietly = TRUE)) stop(p, " failed to install")'
+
       # Set Bioconductor back to release and install other Bioconductor dependencies
       - name: Install other Bioconductor dependencies from release
         run: |
