@@ -186,11 +186,11 @@ separating:
 | feature | term | Sum(Explained_Variance) | MainDriver | MainDriver_Term | MainDriver_Sum(VarianceExplained) |
 |:---|:---|:---|:---|:---|---:|
 | N2-methylguanosine | AGE, GENDER, RACE, STAGE, TISSUE_TYPE | 3.7598809871366, 2.75344828467363, 1.43932034747081, 25.2803273612931, 33.9484968841434 | FALSE, FALSE, FALSE, FALSE, TRUE | TISSUE_TYPE | 33.9485 |
-| 5-methyltetrahydrofolate (5MeTHF) | AGE, GENDER, RACE, STAGE, TISSUE_TYPE | 0.351143408196559, 0.294688079880209, 0.252515004077172, 19.4058160726611, 32.5442969233501 | FALSE, FALSE, FALSE, FALSE, TRUE | TISSUE_TYPE | 32.5443 |
-| N-acetylalanine | AGE, GENDER, RACE, STAGE, TISSUE_TYPE | 0.381811888038144, 1.82507161869685, 2.97460134435356, 19.0079573465895, 32.5442969233501 | FALSE, FALSE, FALSE, FALSE, TRUE | TISSUE_TYPE | 32.5443 |
-| N-acetyl-aspartyl-glutamate (NAAG) | AGE, GENDER, RACE, STAGE, TISSUE_TYPE | 0.212976478603115, 2.75344828467363, 0.235952044704099, 20.3572056704699, 32.2825995362096 | FALSE, FALSE, FALSE, FALSE, TRUE | TISSUE_TYPE | 32.2826 |
-| 1-heptadecanoylglycerophosphoethanolamine\* | AGE, GENDER, RACE, STAGE, TISSUE_TYPE | 4.33031140898824, 0.267851018697989, 0.437853800763463, 22.8424358182214, 30.8783995754163 | FALSE, FALSE, FALSE, FALSE, TRUE | TISSUE_TYPE | 30.8784 |
-| 1-linoleoylglycerophosphoethanolamine\* | AGE, STAGE, TISSUE_TYPE | 4.20115004304429, 22.7555733683955, 30.8783995754163 | FALSE, FALSE, TRUE | TISSUE_TYPE | 30.8784 |
+| 5-methyltetrahydrofolate (5MeTHF) | AGE, GENDER, RACE, STAGE, TISSUE_TYPE | 0.35114340819656, 0.29468807988021, 0.252515004077172, 19.4058160726611, 32.5442969233501 | FALSE, FALSE, FALSE, FALSE, TRUE | TISSUE_TYPE | 32.5443 |
+| N-acetylalanine | AGE, GENDER, RACE, STAGE, TISSUE_TYPE | 0.381811888038143, 1.82507161869685, 2.97460134435355, 19.0079573465896, 32.5442969233501 | FALSE, FALSE, FALSE, FALSE, TRUE | TISSUE_TYPE | 32.5443 |
+| N-acetyl-aspartyl-glutamate (NAAG) | AGE, GENDER, RACE, STAGE, TISSUE_TYPE | 0.212976478603115, 2.75344828467363, 0.235952044704098, 20.3572056704699, 32.2825995362096 | FALSE, FALSE, FALSE, FALSE, TRUE | TISSUE_TYPE | 32.2826 |
+| 1-heptadecanoylglycerophosphoethanolamine\* | AGE, GENDER, RACE, STAGE, TISSUE_TYPE | 4.33031140898825, 0.26785101869799, 0.437853800763462, 22.8424358182214, 30.8783995754163 | FALSE, FALSE, FALSE, FALSE, TRUE | TISSUE_TYPE | 30.8784 |
+| 1-linoleoylglycerophosphoethanolamine\* | AGE, STAGE, TISSUE_TYPE | 4.2011500430443, 22.7555733683955, 30.8783995754163 | FALSE, FALSE, TRUE | TISSUE_TYPE | 30.8784 |
 
 Preview of the DF MetaRes\[\[`res_summary`\]\] including the metabolite
 drivers in rows and list the patients demographics they can separate.
@@ -563,7 +563,7 @@ ccRCC_to_KEGGPathways <- checkmatch_pk_to_data(data = Tissue_MetaData_Extended,
 #> KEGG_Pathways, : 5 duplicated IDs were removed from column KEGG
 #> data has multiple IDs per measurement = TRUE. input_pk has multiple IDs per entry = FALSE.
 #> data has 309 unique entries with 320 unique KEGG IDs. Of those IDs, 249 match, which is 77.8125%.
-#> input_pk has 6645 unique entries with 6645 unique MetaboliteID IDs. Of those IDs, 249 are detected in the data, which is 3.74717832957111%.
+#> input_pk has 6716 unique entries with 6716 unique MetaboliteID IDs. Of those IDs, 249 are detected in the data, which is 3.70756402620607%.
 #> Warning in checkmatch_pk_to_data(data = Tissue_MetaData_Extended, input_pk =
 #> KEGG_Pathways, : There are cases where multiple detected IDs match to multiple
 #> prior knowledge IDs of the same category
@@ -574,18 +574,18 @@ problems_terms <- ccRCC_to_KEGGPathways[["GroupingVariable_summary"]]%>%
 
 | KEGG           | original_count | matches_count | InputID_select | MetaboliteID |
 |:---------------|---------------:|--------------:|:---------------|:-------------|
+| C00221, C00031 |              2 |             2 | NA             | C00221       |
 | C00221, C00031 |              2 |             2 | NA             | C00031       |
 | C00221, C00031 |              2 |             2 | NA             | C00221       |
 | C00221, C00031 |              2 |             2 | NA             | C00221       |
 | C00221, C00031 |              2 |             2 | NA             | C00221       |
-| C00221, C00031 |              2 |             2 | NA             | C00221       |
 | C00221, C00031 |              2 |             2 | NA             | C00031       |
 | C00221, C00031 |              2 |             2 | NA             | C00031       |
 | C00221, C00031 |              2 |             2 | NA             | C00031       |
-| C00258, C01921 |              2 |             2 | NA             | C00258       |
 | C00258, C01921 |              2 |             2 | NA             | C01921       |
-| C03460, C03722 |              2 |             2 | NA             | C03460       |
+| C00258, C01921 |              2 |             2 | NA             | C00258       |
 | C03460, C03722 |              2 |             2 | NA             | C03722       |
+| C03460, C03722 |              2 |             2 | NA             | C03460       |
 | C17737, C00695 |              2 |             2 | NA             | C00695       |
 | C17737, C00695 |              2 |             2 | NA             | C17737       |
 
@@ -615,14 +615,14 @@ filter(original_count>1)
 |:---|:---|---:|---:|:---|:---|:---|:---|
 | C00065, C00716 | NA | 2 | 2 | C00065, C00716 | None | Check | KeepEachID |
 | C00155, C05330 | C00155 | 2 | 1 | C00155 | None | None | None |
-| C00221, C00031 | NA | 2 | 2 | C00221, C00031 | None \|\| Glycolysis / Gluconeogenesis \|\| Pentose phosphate pathway \|\| Metabolic pathways \|\| Biosynthesis of secondary metabolites | Check | KeepOneID |
+| C00221, C00031 | NA | 2 | 2 | C00221, C00031 | None \|\| Pentose phosphate pathway \|\| Glycolysis / Gluconeogenesis \|\| Metabolic pathways \|\| Biosynthesis of secondary metabolites | Check | KeepOneID |
 | C00258, C01921 | NA | 2 | 2 | C00258, C01921 | None \|\| Metabolic pathways | Check | KeepOneID |
 | C00671, C06008 | C00671 | 2 | 1 | C00671 | None | None | None |
 | C01835, C00721, C00420 | NA | 3 | 2 | C01835, C00721 | None | Check | KeepEachID |
 | C01991, C00989 | C00989 | 2 | 1 | C00989 | None | None | None |
 | C02052, C00464 | C00464 | 2 | 1 | C00464 | None | None | None |
-| C03460, C03722 | NA | 2 | 2 | C03460, C03722 | Metabolic pathways \|\| None | Check | KeepOneID |
-| C17737, C00695 | NA | 2 | 2 | C17737, C00695 | None \|\| Secondary bile acid biosynthesis | Check | KeepOneID |
+| C03460, C03722 | NA | 2 | 2 | C03460, C03722 | None \|\| Metabolic pathways | Check | KeepOneID |
+| C17737, C00695 | NA | 2 | 2 | C17737, C00695 | Secondary bile acid biosynthesis \|\| None | Check | KeepOneID |
 
 Terms in KEGG pathways where the same measured feature maps with more
 than one ID, which may inflate the enrichment analysis. {.table
@@ -842,13 +842,13 @@ metadata_info = c(individual = "SUB_PATHWAY",
 
 ## Session information
 
-    #> R version 4.6.1 (2026-06-24)
+    #> R version 4.6.2 (2026-10-29)
     #> Platform: x86_64-pc-linux-gnu
-    #> Running under: Ubuntu 24.04.4 LTS
+    #> Running under: Ubuntu 26.04.1 LTS
     #> 
     #> Matrix products: default
     #> BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
-    #> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+    #> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
     #> 
     #> locale:
     #>  [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C               LC_TIME=en_US.UTF-8        LC_COLLATE=en_US.UTF-8    
@@ -862,48 +862,48 @@ metadata_info = c(individual = "SUB_PATHWAY",
     #> [1] stats     graphics  grDevices utils     datasets  methods   base     
     #> 
     #> other attached packages:
-    #> [1] stringr_1.6.0     tibble_3.3.1      tidyr_1.3.2       rlang_1.3.0       dplyr_1.2.1       magrittr_2.0.5   
-    #> [7] MetaProViz_4.99.0 BiocStyle_2.40.0 
+    #> [1] stringr_1.6.0    tibble_3.3.1     tidyr_1.3.2      rlang_1.3.0      dplyr_1.2.1      magrittr_2.0.5  
+    #> [7] MetaProViz_5.1.0 BiocStyle_2.42.0
     #> 
     #> loaded via a namespace (and not attached):
-    #>   [1] splines_4.6.1               later_1.4.8                 R.oo_1.27.1                 cellranger_1.1.0           
-    #>   [5] polyclip_1.10-7             XML_3.99-0.25               factoextra_2.2.0            lifecycle_1.0.5            
-    #>   [9] httr2_1.3.0                 tcltk_4.6.1                 rstatix_1.1.0               lattice_0.22-9             
-    #>  [13] vroom_1.7.1                 MASS_7.3-66                 backports_1.5.1             limma_3.68.5               
-    #>  [17] sass_0.4.10                 rmarkdown_2.32              jquerylib_0.1.4             yaml_2.3.12                
-    #>  [21] otel_0.2.0                  zip_3.0.2                   sessioninfo_1.2.4           EnhancedVolcano_1.31.0     
-    #>  [25] DBI_1.3.0                   RColorBrewer_1.1-3          lubridate_1.9.5             abind_1.4-8                
-    #>  [29] rvest_1.0.5                 GenomicRanges_1.64.0        purrr_1.2.2                 R.utils_2.13.0             
-    #>  [33] ggraph_2.2.2                BiocGenerics_0.58.1         hash_2.2.6.4                tweenr_2.0.3               
-    #>  [37] rappdirs_0.3.4              IRanges_2.46.0              S4Vectors_0.50.3            ggrepel_0.9.8              
-    #>  [41] pheatmap_1.0.13             parallelly_1.48.0           pkgdown_2.2.1               svglite_2.2.2              
-    #>  [45] codetools_0.2-20            DelayedArray_0.38.2         xml2_1.6.0                  ggforce_0.5.0              
-    #>  [49] tidyselect_1.2.1            farver_2.1.2                viridis_0.6.5               ComplexUpset_1.3.3         
-    #>  [53] matrixStats_1.5.0           stats4_4.6.1                Seqinfo_1.2.0               jsonlite_2.0.0             
-    #>  [57] tidygraph_1.3.1             Formula_1.2-6               systemfonts_1.3.2           tools_4.6.1                
-    #>  [61] progress_1.2.3              ragg_1.5.2                  Rcpp_1.1.2                  ggVennDiagram_1.5.7        
-    #>  [65] glue_1.8.1                  gridExtra_2.3.1             SparseArray_1.12.3          xfun_0.61                  
-    #>  [69] decoupleR_2.17.0            qvalue_2.44.0               MatrixGenerics_1.24.0       ggfortify_0.4.24           
-    #>  [73] withr_3.0.3                 BiocManager_1.30.27         fastmap_1.2.0               digest_0.6.39              
-    #>  [77] timechange_0.4.0            R6_2.6.1                    textshaping_1.0.5           colorspace_2.1-3           
-    #>  [81] gtools_3.9.5                RSQLite_3.53.3              R.methodsS3_1.8.2           generics_0.1.4             
-    #>  [85] prettyunits_1.2.0           graphlayouts_1.2.5          httr_1.4.9                  htmlwidgets_1.6.4          
-    #>  [89] S4Arrays_1.12.1             scatterplot3d_0.3-45        inflection_1.3.7            pkgconfig_2.0.3            
-    #>  [93] gtable_0.3.6                blob_1.3.0                  S7_0.2.2                    XVector_0.52.0             
-    #>  [97] OmnipathR_4.1.0             htmltools_0.5.9             carData_3.0-6               bookdown_0.48              
-    #> [101] scales_1.4.0                kableExtra_1.4.1            Biobase_2.72.0              knitr_1.52                 
-    #> [105] rstudioapi_0.19.0           tzdb_0.5.0                  reshape2_1.4.5              checkmate_2.3.4            
-    #> [109] curl_8.0.0                  cachem_1.1.0                Polychrome_1.6.2            parallel_4.6.1             
-    #> [113] vipor_0.4.7                 cosmosR_1.20.0              desc_1.4.3                  pillar_1.11.1              
-    #> [117] grid_4.6.1                  logger_0.4.3                vctrs_0.7.3                 ggpubr_1.0.0               
-    #> [121] car_3.1-5                   beeswarm_0.4.0              evaluate_1.0.5              readr_2.2.0                
-    #> [125] tinytex_0.61                magick_2.9.1                cli_3.6.6                   compiler_4.6.1             
-    #> [129] crayon_1.5.3                ggsignif_0.6.4              labeling_0.4.3              plyr_1.8.9                 
-    #> [133] fs_2.1.0                    ggbeeswarm_0.7.3            writexl_2.0.1               stringi_1.8.9              
-    #> [137] viridisLite_0.4.3           BiocParallel_1.46.0         Matrix_1.7-6                hms_1.1.4                  
-    #> [141] patchwork_1.3.2             bit64_4.8.6                 ggplot2_4.0.3               statmod_1.5.2              
-    #> [145] SummarizedExperiment_1.42.0 igraph_2.3.4                broom_1.0.13                memoise_2.0.1              
-    #> [149] bslib_0.12.0                bit_4.6.0                   readxl_1.5.0.1
+    #>   [1] RColorBrewer_1.1-3          rstudioapi_0.19.0           jsonlite_2.0.0              magick_2.9.1               
+    #>   [5] ggbeeswarm_0.7.3            farver_2.1.2                rmarkdown_2.32              fs_2.1.0                   
+    #>   [9] ragg_1.5.2                  vctrs_0.7.3                 memoise_2.0.1               tinytex_0.62               
+    #>  [13] rstatix_1.1.0               htmltools_0.5.9             S4Arrays_1.14.0             progress_1.2.3             
+    #>  [17] curl_8.2.0                  ComplexUpset_1.3.3          decoupleR_2.20.0            broom_1.0.13               
+    #>  [21] cellranger_1.1.0            SparseArray_1.13.5          Formula_1.2-6               sass_0.5.0                 
+    #>  [25] parallelly_1.50.0           bslib_0.12.0                htmlwidgets_1.6.4           desc_1.4.3                 
+    #>  [29] plyr_1.8.9                  httr2_1.3.0                 lubridate_1.9.5             cachem_1.1.0               
+    #>  [33] igraph_2.3.4                lifecycle_1.0.5             pkgconfig_2.0.3             Matrix_1.7-6               
+    #>  [37] R6_2.6.1                    fastmap_1.2.0               MatrixGenerics_1.26.0       digest_0.6.39              
+    #>  [41] colorspace_2.1-4            patchwork_1.3.2             S4Vectors_0.52.0            textshaping_1.1.0          
+    #>  [45] GenomicRanges_1.66.0        RSQLite_3.54.1              ggpubr_1.0.0                labeling_0.4.3             
+    #>  [49] filelock_1.0.3              timechange_0.4.0            polyclip_1.10-7             abind_1.4-8                
+    #>  [53] compiler_4.6.2              bit64_4.8.6                 withr_3.0.3                 S7_1.0.0                   
+    #>  [57] backports_1.5.1             BiocParallel_1.48.0         viridis_0.6.5               carData_3.0-6              
+    #>  [61] DBI_1.4.0                   logger_0.4.3                OmnipathR_4.1.7             ggforce_0.6.0              
+    #>  [65] R.utils_2.13.0              ggsignif_0.6.4              cosmosR_1.22.0              MASS_7.3-66                
+    #>  [69] rappdirs_0.3.4              DelayedArray_0.40.0         sessioninfo_1.2.4           scatterplot3d_0.3-45       
+    #>  [73] gtools_3.9.5                tools_4.6.2                 vipor_0.4.7                 otel_0.3.0                 
+    #>  [77] beeswarm_0.4.0              zip_3.0.2                   R.oo_1.27.1                 glue_1.8.1                 
+    #>  [81] grid_4.6.2                  checkmate_2.3.4             reshape2_1.4.5              generics_0.1.4             
+    #>  [85] gtable_0.3.6                tzdb_0.5.0                  R.methodsS3_1.8.2           ggVennDiagram_1.5.7        
+    #>  [89] hms_1.1.4                   tidygraph_1.3.1             xml2_1.6.0                  car_3.1-5                  
+    #>  [93] XVector_0.54.0              BiocGenerics_0.60.0         ggrepel_0.9.8               pillar_1.11.1              
+    #>  [97] vroom_1.7.1                 limma_4.0.0                 later_1.4.8                 splines_4.6.2              
+    #> [101] tweenr_2.0.3                lattice_0.23-1              bit_4.6.0                   tidyselect_1.2.1           
+    #> [105] knitr_1.52                  gridExtra_2.3.1             bookdown_0.48               IRanges_2.48.0             
+    #> [109] Seqinfo_1.4.0               SummarizedExperiment_1.44.0 svglite_2.2.2               stats4_4.6.2               
+    #> [113] xfun_0.63                   graphlayouts_1.3.0          Biobase_2.74.0              statmod_1.5.2              
+    #> [117] factoextra_2.2.0            matrixStats_1.5.0           pheatmap_1.0.13             stringi_1.8.9              
+    #> [121] yaml_2.3.12                 kableExtra_1.4.1            evaluate_1.0.5              codetools_0.2-20           
+    #> [125] tcltk_4.6.2                 ggraph_2.2.2                qvalue_2.46.0               hash_2.2.6.4               
+    #> [129] BiocManager_1.30.27         Polychrome_1.6.2            cli_3.6.6                   systemfonts_1.3.4          
+    #> [133] jquerylib_0.1.4             EnhancedVolcano_1.31.0      Rcpp_1.1.2                  readxl_1.6.0               
+    #> [137] XML_3.99-0.25               parallel_4.6.2              ggfortify_0.4.25            pkgdown_2.2.1              
+    #> [141] ggplot2_4.0.4               readr_2.2.0                 blob_1.3.0                  prettyunits_1.2.0          
+    #> [145] viridisLite_0.4.3           scales_1.4.0                writexl_2.0.1               inflection_1.3.7           
+    #> [149] purrr_1.2.2                 crayon_1.5.3
 
 ## Bibliography
 

@@ -404,13 +404,13 @@ scrollable_table(bench$footprint, digits = 2, caption = "Resource footprint (def
 | Gaude: metabolite-pathway | Derived pathway | pathway-metabolite | 90 | 822 | 3822 | 42.47 | 4.65 |
 | Hallmarks: metabolite-enzyme | Derived pathway | pathway-metabolic_enzyme | 50 | 4384 | 7322 | 146.44 | 1.67 |
 | Hallmarks: metabolite-pathway | Derived pathway | pathway-metabolite | 48 | 753 | 4536 | 94.50 | 6.02 |
-| KEGG | Pathway | pathway-metabolite | 453 | 6645 | 19055 | 42.06 | 2.87 |
+| KEGG | Pathway | pathway-metabolite | 454 | 6716 | 19193 | 42.28 | 2.86 |
 | MACdb | Cancer association | metabolite-cancer | 212 | 5404 | 17939 | 84.62 | 3.32 |
 | MetaLinks enzyme | Interaction | metabolite-protein | 2516 | 911 | 11936 | 4.74 | 13.10 |
 | MetaLinks receptor | Interaction | metabolite-protein | 671 | 373 | 9558 | 14.24 | 25.62 |
 | MetaLinks transporter | Interaction | metabolite-protein | 481 | 385 | 3067 | 6.38 | 7.97 |
-| Reactome | Pathway | pathway-metabolite | 2448 | 3197 | 35741 | 14.60 | 11.18 |
-| WikiPathways | Pathway | pathway-metabolite | 693 | 1920 | 6638 | 9.58 | 3.46 |
+| Reactome | Pathway | pathway-metabolite | 2454 | 3175 | 35568 | 14.49 | 11.20 |
+| WikiPathways | Pathway | pathway-metabolite | 697 | 1999 | 6835 | 9.81 | 3.42 |
 
 Resource footprint (default exclusion) {.table}
 
@@ -448,13 +448,13 @@ scrollable_table(bench$term_size, digits = 2, caption = "Term-size distribution"
 | Gaude: metabolite-pathway | Derived pathway | pathway-metabolite | 1 | 21.5 | 42.47 | 199 |
 | Hallmarks: metabolite-enzyme | Derived pathway | pathway-metabolic_enzyme | 32 | 180.0 | 146.44 | 200 |
 | Hallmarks: metabolite-pathway | Derived pathway | pathway-metabolite | 1 | 56.0 | 94.50 | 362 |
-| KEGG | Pathway | pathway-metabolite | 1 | 11.0 | 42.06 | 3234 |
+| KEGG | Pathway | pathway-metabolite | 1 | 11.0 | 42.28 | 3259 |
 | MACdb | Cancer association | metabolite-cancer | 1 | 25.0 | 84.62 | 1659 |
 | MetaLinks enzyme | Interaction | metabolite-protein | 1 | 2.0 | 4.74 | 89 |
 | MetaLinks receptor | Interaction | metabolite-protein | 1 | 4.0 | 14.24 | 65 |
 | MetaLinks transporter | Interaction | metabolite-protein | 1 | 3.0 | 6.38 | 90 |
-| Reactome | Pathway | pathway-metabolite | 1 | 5.0 | 14.60 | 1645 |
-| WikiPathways | Pathway | pathway-metabolite | 1 | 5.0 | 9.58 | 468 |
+| Reactome | Pathway | pathway-metabolite | 1 | 5.0 | 14.49 | 1625 |
+| WikiPathways | Pathway | pathway-metabolite | 1 | 5.0 | 9.81 | 468 |
 
 Term-size distribution {.table}
 
@@ -538,13 +538,13 @@ scrollable_table(
 | Gaude: metabolite-pathway | pathway-metabolite | 830 | 822 | -8 | -0.010 | 3899 | 3822 | -77 | -0.020 |
 | Hallmarks: metabolite-enzyme | pathway-metabolic_enzyme | 4384 | 4384 | 0 | 0.000 | 7322 | 7322 | 0 | 0.000 |
 | Hallmarks: metabolite-pathway | pathway-metabolite | 761 | 753 | -8 | -0.011 | 4613 | 4536 | -77 | -0.017 |
-| KEGG | pathway-metabolite | 6671 | 6645 | -26 | -0.004 | 19586 | 19055 | -531 | -0.027 |
+| KEGG | pathway-metabolite | 6742 | 6716 | -26 | -0.004 | 19729 | 19193 | -536 | -0.027 |
 | MACdb | metabolite-cancer | 5407 | 5404 | -3 | -0.001 | 17953 | 17939 | -14 | -0.001 |
 | MetaLinks enzyme | metabolite-protein | 921 | 911 | -10 | -0.011 | 14045 | 11936 | -2109 | -0.150 |
 | MetaLinks receptor | metabolite-protein | 380 | 373 | -7 | -0.018 | 9827 | 9558 | -269 | -0.027 |
 | MetaLinks transporter | metabolite-protein | 394 | 385 | -9 | -0.023 | 3526 | 3067 | -459 | -0.130 |
-| Reactome | pathway-metabolite | 3223 | 3197 | -26 | -0.008 | 38177 | 35741 | -2436 | -0.064 |
-| WikiPathways | pathway-metabolite | 1920 | 1920 | 0 | 0.000 | 6638 | 6638 | 0 | 0.000 |
+| Reactome | pathway-metabolite | 3200 | 3175 | -25 | -0.008 | 38020 | 35568 | -2452 | -0.064 |
+| WikiPathways | pathway-metabolite | 1999 | 1999 | 0 | 0.000 | 6835 | 6835 | 0 | 0.000 |
 
 Effect of the default exclusion {.table}
 
@@ -782,29 +782,28 @@ scrollable_table(kegg_cluster$cluster_summary, digits = 2, caption = "KEGG clust
 
 | cluster    | n_terms | pct_terms |
 |:-----------|--------:|----------:|
-| None       |     319 |     70.42 |
+| None       |     322 |     70.93 |
 | cluster117 |       2 |      0.44 |
 | cluster125 |       2 |      0.44 |
 | cluster138 |       2 |      0.44 |
 | cluster14  |       4 |      0.88 |
-| cluster144 |       7 |      1.55 |
+| cluster144 |       7 |      1.54 |
 | cluster147 |       2 |      0.44 |
 | cluster154 |       3 |      0.66 |
-| cluster16  |      18 |      3.97 |
-| cluster161 |       2 |      0.44 |
-| cluster164 |       2 |      0.44 |
-| cluster178 |       2 |      0.44 |
-| cluster180 |       3 |      0.66 |
-| cluster2   |       2 |      0.44 |
-| cluster227 |       2 |      0.44 |
+| cluster16  |      17 |      3.74 |
+| cluster162 |       2 |      0.44 |
+| cluster165 |       2 |      0.44 |
+| cluster179 |       2 |      0.44 |
+| cluster181 |       3 |      0.66 |
+| cluster229 |       2 |      0.44 |
 | cluster26  |       2 |      0.44 |
 | cluster42  |       4 |      0.88 |
-| cluster44  |      19 |      4.19 |
+| cluster44  |      23 |      5.07 |
 | cluster46  |       3 |      0.66 |
 | cluster59  |       2 |      0.44 |
 | cluster66  |       2 |      0.44 |
-| cluster7   |      17 |      3.75 |
-| cluster9   |      32 |      7.06 |
+| cluster7   |      17 |      3.74 |
+| cluster9   |      29 |      6.39 |
 
 KEGG cluster summary {.table}
 
@@ -1536,13 +1535,13 @@ clustering results, we suggest to consider the following questions:
 
 ## Session information
 
-    #> R version 4.6.1 (2026-06-24)
+    #> R version 4.6.2 (2026-10-29)
     #> Platform: x86_64-pc-linux-gnu
-    #> Running under: Ubuntu 24.04.4 LTS
+    #> Running under: Ubuntu 26.04.1 LTS
     #> 
     #> Matrix products: default
     #> BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
-    #> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+    #> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
     #> 
     #> locale:
     #>  [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C               LC_TIME=en_US.UTF-8        LC_COLLATE=en_US.UTF-8    
@@ -1556,48 +1555,48 @@ clustering results, we suggest to consider the following questions:
     #> [1] stats     graphics  grDevices utils     datasets  methods   base     
     #> 
     #> other attached packages:
-    #> [1] scales_1.4.0      knitr_1.52        ggplot2_4.0.3     tibble_3.3.1      purrr_1.2.2       tidyr_1.3.2      
-    #> [7] dplyr_1.2.1       MetaProViz_4.99.0 BiocStyle_2.40.0 
+    #> [1] scales_1.4.0     knitr_1.52       ggplot2_4.0.4    tibble_3.3.1     purrr_1.2.2      tidyr_1.3.2     
+    #> [7] dplyr_1.2.1      MetaProViz_5.1.0 BiocStyle_2.42.0
     #> 
     #> loaded via a namespace (and not attached):
-    #>   [1] splines_4.6.1               later_1.4.8                 R.oo_1.27.1                 cellranger_1.1.0           
-    #>   [5] polyclip_1.10-7             XML_3.99-0.25               factoextra_2.2.0            lifecycle_1.0.5            
-    #>   [9] httr2_1.3.0                 tcltk_4.6.1                 rstatix_1.1.0               lattice_0.22-9             
-    #>  [13] vroom_1.7.1                 MASS_7.3-66                 backports_1.5.1             magrittr_2.0.5             
-    #>  [17] limma_3.68.5                sass_0.4.10                 rmarkdown_2.32              jquerylib_0.1.4            
-    #>  [21] yaml_2.3.12                 otel_0.2.0                  zip_3.0.2                   sessioninfo_1.2.4          
-    #>  [25] EnhancedVolcano_1.31.0      DBI_1.3.0                   RColorBrewer_1.1-3          lubridate_1.9.5            
-    #>  [29] abind_1.4-8                 rvest_1.0.5                 GenomicRanges_1.64.0        R.utils_2.13.0             
-    #>  [33] ggraph_2.2.2                BiocGenerics_0.58.1         hash_2.2.6.4                tweenr_2.0.3               
-    #>  [37] rappdirs_0.3.4              IRanges_2.46.0              S4Vectors_0.50.3            ggrepel_0.9.8              
-    #>  [41] pheatmap_1.0.13             parallelly_1.48.0           pkgdown_2.2.1               svglite_2.2.2              
-    #>  [45] codetools_0.2-20            DelayedArray_0.38.2         xml2_1.6.0                  ggforce_0.5.0              
-    #>  [49] tidyselect_1.2.1            farver_2.1.2                viridis_0.6.5               ComplexUpset_1.3.3         
-    #>  [53] matrixStats_1.5.0           stats4_4.6.1                Seqinfo_1.2.0               jsonlite_2.0.0             
-    #>  [57] tidygraph_1.3.1             Formula_1.2-6               systemfonts_1.3.2           tools_4.6.1                
-    #>  [61] progress_1.2.3              ragg_1.5.2                  Rcpp_1.1.2                  glue_1.8.1                 
-    #>  [65] gridExtra_2.3.1             SparseArray_1.12.3          xfun_0.61                   decoupleR_2.17.0           
-    #>  [69] qvalue_2.44.0               MatrixGenerics_1.24.0       ggfortify_0.4.24            withr_3.0.3                
-    #>  [73] BiocManager_1.30.27         fastmap_1.2.0               digest_0.6.39               timechange_0.4.0           
-    #>  [77] R6_2.6.1                    textshaping_1.0.5           colorspace_2.1-3            lpSolve_5.6.23             
-    #>  [81] gtools_3.9.5                RSQLite_3.53.3              R.methodsS3_1.8.2           generics_0.1.4             
-    #>  [85] prettyunits_1.2.0           graphlayouts_1.2.5          httr_1.4.9                  htmlwidgets_1.6.4          
-    #>  [89] S4Arrays_1.12.1             scatterplot3d_0.3-45        inflection_1.3.7            pkgconfig_2.0.3            
-    #>  [93] gtable_0.3.6                blob_1.3.0                  S7_0.2.2                    XVector_0.52.0             
-    #>  [97] OmnipathR_4.1.0             htmltools_0.5.9             carData_3.0-6               bookdown_0.48              
-    #> [101] kableExtra_1.4.1            Biobase_2.72.0              rstudioapi_0.19.0           tzdb_0.5.0                 
-    #> [105] reshape2_1.4.5              rjson_0.2.23                checkmate_2.3.4             curl_8.0.0                 
-    #> [109] cachem_1.1.0                Polychrome_1.6.2            stringr_1.6.0               parallel_4.6.1             
-    #> [113] vipor_0.4.7                 cosmosR_1.20.0              desc_1.4.3                  pillar_1.11.1              
-    #> [117] grid_4.6.1                  logger_0.4.3                vctrs_0.7.3                 ggpubr_1.0.0               
-    #> [121] car_3.1-5                   beeswarm_0.4.0              evaluate_1.0.5              readr_2.2.0                
-    #> [125] cli_3.6.6                   compiler_4.6.1              rlang_1.3.0                 crayon_1.5.3               
-    #> [129] ggsignif_0.6.4              labeling_0.4.3              plyr_1.8.9                  fs_2.1.0                   
-    #> [133] ggbeeswarm_0.7.3            writexl_2.0.1               stringi_1.8.9               viridisLite_0.4.3          
-    #> [137] BiocParallel_1.46.0         Matrix_1.7-6                hms_1.1.4                   patchwork_1.3.2            
-    #> [141] bit64_4.8.6                 statmod_1.5.2               SummarizedExperiment_1.42.0 CARNIVAL_2.22.0            
-    #> [145] igraph_2.3.4                broom_1.0.13                memoise_2.0.1               bslib_0.12.0               
-    #> [149] bit_4.6.0                   readxl_1.5.0.1
+    #>   [1] RColorBrewer_1.1-3          rstudioapi_0.19.0           jsonlite_2.0.0              magrittr_2.0.5             
+    #>   [5] ggbeeswarm_0.7.3            farver_2.1.2                rmarkdown_2.32              fs_2.1.0                   
+    #>   [9] ragg_1.5.2                  vctrs_0.7.3                 memoise_2.0.1               rstatix_1.1.0              
+    #>  [13] htmltools_0.5.9             S4Arrays_1.14.0             progress_1.2.3              curl_8.2.0                 
+    #>  [17] ComplexUpset_1.3.3          decoupleR_2.20.0            broom_1.0.13                cellranger_1.1.0           
+    #>  [21] SparseArray_1.13.5          Formula_1.2-6               sass_0.5.0                  parallelly_1.50.0          
+    #>  [25] bslib_0.12.0                htmlwidgets_1.6.4           desc_1.4.3                  CARNIVAL_2.24.0            
+    #>  [29] plyr_1.8.9                  httr2_1.3.0                 lubridate_1.9.5             cachem_1.1.0               
+    #>  [33] igraph_2.3.4                lifecycle_1.0.5             pkgconfig_2.0.3             Matrix_1.7-6               
+    #>  [37] R6_2.6.1                    fastmap_1.2.0               MatrixGenerics_1.26.0       digest_0.6.39              
+    #>  [41] colorspace_2.1-4            patchwork_1.3.2             S4Vectors_0.52.0            textshaping_1.1.0          
+    #>  [45] GenomicRanges_1.66.0        RSQLite_3.54.1              ggpubr_1.0.0                labeling_0.4.3             
+    #>  [49] filelock_1.0.3              timechange_0.4.0            polyclip_1.10-7             abind_1.4-8                
+    #>  [53] compiler_4.6.2              bit64_4.8.6                 withr_3.0.3                 S7_1.0.0                   
+    #>  [57] backports_1.5.1             BiocParallel_1.48.0         viridis_0.6.5               carData_3.0-6              
+    #>  [61] DBI_1.4.0                   logger_0.4.3                OmnipathR_4.1.7             ggforce_0.6.0              
+    #>  [65] R.utils_2.13.0              ggsignif_0.6.4              cosmosR_1.22.0              MASS_7.3-66                
+    #>  [69] rappdirs_0.3.4              DelayedArray_0.40.0         sessioninfo_1.2.4           rjson_0.2.23               
+    #>  [73] scatterplot3d_0.3-45        gtools_3.9.5                tools_4.6.2                 vipor_0.4.7                
+    #>  [77] otel_0.3.0                  beeswarm_0.4.0              zip_3.0.2                   R.oo_1.27.1                
+    #>  [81] glue_1.8.1                  grid_4.6.2                  checkmate_2.3.4             reshape2_1.4.5             
+    #>  [85] lpSolve_5.6.23              generics_0.1.4              gtable_0.3.6                tzdb_0.5.0                 
+    #>  [89] R.methodsS3_1.8.2           hms_1.1.4                   tidygraph_1.3.1             xml2_1.6.0                 
+    #>  [93] car_3.1-5                   XVector_0.54.0              BiocGenerics_0.60.0         ggrepel_0.9.8              
+    #>  [97] pillar_1.11.1               stringr_1.6.0               vroom_1.7.1                 limma_4.0.0                
+    #> [101] later_1.4.8                 splines_4.6.2               tweenr_2.0.3                lattice_0.23-1             
+    #> [105] bit_4.6.0                   tidyselect_1.2.1            gridExtra_2.3.1             bookdown_0.48              
+    #> [109] IRanges_2.48.0              Seqinfo_1.4.0               SummarizedExperiment_1.44.0 svglite_2.2.2              
+    #> [113] stats4_4.6.2                xfun_0.63                   graphlayouts_1.3.0          Biobase_2.74.0             
+    #> [117] statmod_1.5.2               factoextra_2.2.0            matrixStats_1.5.0           pheatmap_1.0.13            
+    #> [121] stringi_1.8.9               yaml_2.3.12                 kableExtra_1.4.1            evaluate_1.0.5             
+    #> [125] codetools_0.2-20            tcltk_4.6.2                 ggraph_2.2.2                qvalue_2.46.0              
+    #> [129] hash_2.2.6.4                BiocManager_1.30.27         Polychrome_1.6.2            cli_3.6.6                  
+    #> [133] systemfonts_1.3.4           jquerylib_0.1.4             EnhancedVolcano_1.31.0      Rcpp_1.1.2                 
+    #> [137] readxl_1.6.0                XML_3.99-0.25               parallel_4.6.2              ggfortify_0.4.25           
+    #> [141] pkgdown_2.2.1               readr_2.2.0                 blob_1.3.0                  prettyunits_1.2.0          
+    #> [145] viridisLite_0.4.3           writexl_2.0.1               inflection_1.3.7            crayon_1.5.3               
+    #> [149] rlang_1.3.0
 
 ## Bibliography
 

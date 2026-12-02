@@ -72,28 +72,32 @@ A `list` with three elements:
 ## Examples
 
 ``` r
-if (FALSE) { # \dontrun{
-data(cellular_meta)
-DetectedIDs <- cellular_meta %>%
-    dplyr::select("Metabolite", "HMDB") %>%
-    tidyr::drop_na()
-input_pathway <- translate_id(
-    data = metsigdb_kegg(),
-    metadata_info = c(
-        InputID = "MetaboliteID",
-        grouping_variable = "term"
-    ),
-    from = c("kegg"),
-    to = c("hmdb")
-)[["TranslatedDF"]] %>% tidyr::drop_na()
+# Detected metabolites (lactate has two HMDB IDs) and a small pathway set
+detected <- data.frame(
+    Metabolite = c("glucose", "pyruvate", "citrate", "lactate"),
+    HMDB = c(
+        "HMDB0000122", "HMDB0000243", "HMDB0000094",
+        "HMDB0000190, HMDB0001311"
+    )
+)
+pathways <- data.frame(
+    term = c(rep("Glycolysis", 3), rep("TCA cycle", 2)),
+    hmdb = c(
+        "HMDB0000122", "HMDB0000243", "HMDB0000190",
+        "HMDB0000243", "HMDB0000094"
+    )
+)
 Res <- checkmatch_pk_to_data(
-    data = DetectedIDs,
-    input_pk = input_pathway,
+    data = detected,
+    input_pk = pathways,
     metadata_info = c(
         InputID = "HMDB",
         PriorID = "hmdb",
         grouping_variable = "term"
-    )
+    ),
+    save_table = NULL
 )
-} # }
+#> data has multiple IDs per measurement = TRUE. input_pk has multiple IDs per entry = FALSE.
+#> data has 4 unique entries with 5 unique HMDB IDs. Of those IDs, 4 match, which is 80%.
+#> input_pk has 4 unique entries with 4 unique hmdb IDs. Of those IDs, 4 are detected in the data, which is 100%.
 ```

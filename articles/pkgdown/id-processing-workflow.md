@@ -735,13 +735,13 @@ vignette](https://saezlab.github.io/MetaProViz/articles/pkgdown/prior-knowledge.
 ``` r
 
 sessionInfo()
-#> R version 4.6.1 (2026-06-24)
+#> R version 4.6.2 (2026-10-29)
 #> Platform: x86_64-pc-linux-gnu
-#> Running under: Ubuntu 24.04.4 LTS
+#> Running under: Ubuntu 26.04.1 LTS
 #> 
 #> Matrix products: default
 #> BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
-#> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+#> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
 #> 
 #> locale:
 #>  [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C              
@@ -758,7 +758,7 @@ sessionInfo()
 #> [1] stats     graphics  grDevices utils     datasets  methods   base     
 #> 
 #> other attached packages:
-#> [1] tibble_3.3.1      dplyr_1.2.1       MetaProViz_4.99.0 BiocStyle_2.40.0 
+#> [1] tibble_3.3.1     dplyr_1.2.1      MetaProViz_5.1.0 BiocStyle_2.42.0
 #> 
 #> loaded via a namespace (and not attached):
 #>   [1] RColorBrewer_1.1-3          rstudioapi_0.19.0          
@@ -767,74 +767,73 @@ sessionInfo()
 #>   [7] rmarkdown_2.32              fs_2.1.0                   
 #>   [9] ragg_1.5.2                  vctrs_0.7.3                
 #>  [11] memoise_2.0.1               rstatix_1.1.0              
-#>  [13] htmltools_0.5.9             S4Arrays_1.12.1            
-#>  [15] progress_1.2.3              curl_8.0.0                 
-#>  [17] ComplexUpset_1.3.3          decoupleR_2.17.0           
+#>  [13] htmltools_0.5.9             S4Arrays_1.14.0            
+#>  [15] progress_1.2.3              curl_8.2.0                 
+#>  [17] ComplexUpset_1.3.3          decoupleR_2.20.0           
 #>  [19] broom_1.0.13                cellranger_1.1.0           
-#>  [21] SparseArray_1.12.3          Formula_1.2-6              
-#>  [23] sass_0.4.10                 parallelly_1.48.0          
+#>  [21] SparseArray_1.13.5          Formula_1.2-6              
+#>  [23] sass_0.5.0                  parallelly_1.50.0          
 #>  [25] bslib_0.12.0                htmlwidgets_1.6.4          
 #>  [27] desc_1.4.3                  plyr_1.8.9                 
 #>  [29] httr2_1.3.0                 lubridate_1.9.5            
 #>  [31] cachem_1.1.0                igraph_2.3.4               
 #>  [33] lifecycle_1.0.5             pkgconfig_2.0.3            
 #>  [35] Matrix_1.7-6                R6_2.6.1                   
-#>  [37] fastmap_1.2.0               MatrixGenerics_1.24.0      
-#>  [39] digest_0.6.39               colorspace_2.1-3           
-#>  [41] patchwork_1.3.2             S4Vectors_0.50.3           
-#>  [43] textshaping_1.0.5           GenomicRanges_1.64.0       
-#>  [45] RSQLite_3.53.3              ggpubr_1.0.0               
-#>  [47] labeling_0.4.3              timechange_0.4.0           
-#>  [49] polyclip_1.10-7             httr_1.4.9                 
-#>  [51] abind_1.4-8                 compiler_4.6.1             
+#>  [37] fastmap_1.2.0               MatrixGenerics_1.26.0      
+#>  [39] digest_0.6.39               colorspace_2.1-4           
+#>  [41] patchwork_1.3.2             S4Vectors_0.52.0           
+#>  [43] textshaping_1.1.0           GenomicRanges_1.66.0       
+#>  [45] RSQLite_3.54.1              ggpubr_1.0.0               
+#>  [47] labeling_0.4.3              filelock_1.0.3             
+#>  [49] timechange_0.4.0            polyclip_1.10-7            
+#>  [51] abind_1.4-8                 compiler_4.6.2             
 #>  [53] bit64_4.8.6                 withr_3.0.3                
-#>  [55] S7_0.2.2                    backports_1.5.1            
-#>  [57] BiocParallel_1.46.0         viridis_0.6.5              
-#>  [59] carData_3.0-6               DBI_1.3.0                  
-#>  [61] logger_0.4.3                OmnipathR_4.1.0            
-#>  [63] ggforce_0.5.0               R.utils_2.13.0             
-#>  [65] ggsignif_0.6.4              cosmosR_1.20.0             
+#>  [55] S7_1.0.0                    backports_1.5.1            
+#>  [57] BiocParallel_1.48.0         viridis_0.6.5              
+#>  [59] carData_3.0-6               DBI_1.4.0                  
+#>  [61] logger_0.4.3                OmnipathR_4.1.7            
+#>  [63] ggforce_0.6.0               R.utils_2.13.0             
+#>  [65] ggsignif_0.6.4              cosmosR_1.22.0             
 #>  [67] MASS_7.3-66                 rappdirs_0.3.4             
-#>  [69] DelayedArray_0.38.2         sessioninfo_1.2.4          
+#>  [69] DelayedArray_0.40.0         sessioninfo_1.2.4          
 #>  [71] scatterplot3d_0.3-45        gtools_3.9.5               
-#>  [73] tools_4.6.1                 vipor_0.4.7                
-#>  [75] otel_0.2.0                  beeswarm_0.4.0             
+#>  [73] tools_4.6.2                 vipor_0.4.7                
+#>  [75] otel_0.3.0                  beeswarm_0.4.0             
 #>  [77] zip_3.0.2                   R.oo_1.27.1                
-#>  [79] glue_1.8.1                  grid_4.6.1                 
+#>  [79] glue_1.8.1                  grid_4.6.2                 
 #>  [81] checkmate_2.3.4             reshape2_1.4.5             
 #>  [83] generics_0.1.4              gtable_0.3.6               
 #>  [85] tzdb_0.5.0                  R.methodsS3_1.8.2          
 #>  [87] tidyr_1.3.2                 hms_1.1.4                  
 #>  [89] tidygraph_1.3.1             xml2_1.6.0                 
-#>  [91] car_3.1-5                   XVector_0.52.0             
-#>  [93] BiocGenerics_0.58.1         ggrepel_0.9.8              
+#>  [91] car_3.1-5                   XVector_0.54.0             
+#>  [93] BiocGenerics_0.60.0         ggrepel_0.9.8              
 #>  [95] pillar_1.11.1               stringr_1.6.0              
-#>  [97] limma_3.68.5                later_1.4.8                
-#>  [99] splines_4.6.1               tweenr_2.0.3               
-#> [101] lattice_0.22-9              bit_4.6.0                  
+#>  [97] limma_4.0.0                 later_1.4.8                
+#>  [99] splines_4.6.2               tweenr_2.0.3               
+#> [101] lattice_0.23-1              bit_4.6.0                  
 #> [103] tidyselect_1.2.1            knitr_1.52                 
 #> [105] gridExtra_2.3.1             bookdown_0.48              
-#> [107] IRanges_2.46.0              Seqinfo_1.2.0              
-#> [109] SummarizedExperiment_1.42.0 svglite_2.2.2              
-#> [111] stats4_4.6.1                xfun_0.61                  
-#> [113] graphlayouts_1.2.5          Biobase_2.72.0             
+#> [107] IRanges_2.48.0              Seqinfo_1.4.0              
+#> [109] SummarizedExperiment_1.44.0 svglite_2.2.2              
+#> [111] stats4_4.6.2                xfun_0.63                  
+#> [113] graphlayouts_1.3.0          Biobase_2.74.0             
 #> [115] statmod_1.5.2               factoextra_2.2.0           
 #> [117] matrixStats_1.5.0           pheatmap_1.0.13            
 #> [119] stringi_1.8.9               yaml_2.3.12                
 #> [121] kableExtra_1.4.1            evaluate_1.0.5             
-#> [123] codetools_0.2-20            tcltk_4.6.1                
-#> [125] ggraph_2.2.2                qvalue_2.44.0              
+#> [123] codetools_0.2-20            tcltk_4.6.2                
+#> [125] ggraph_2.2.2                qvalue_2.46.0              
 #> [127] hash_2.2.6.4                BiocManager_1.30.27        
 #> [129] Polychrome_1.6.2            cli_3.6.6                  
-#> [131] systemfonts_1.3.2           jquerylib_0.1.4            
+#> [131] systemfonts_1.3.4           jquerylib_0.1.4            
 #> [133] EnhancedVolcano_1.31.0      Rcpp_1.1.2                 
-#> [135] readxl_1.5.0.1              XML_3.99-0.25              
-#> [137] parallel_4.6.1              ggfortify_0.4.24           
-#> [139] pkgdown_2.2.1               ggplot2_4.0.3              
+#> [135] readxl_1.6.0                XML_3.99-0.25              
+#> [137] parallel_4.6.2              ggfortify_0.4.25           
+#> [139] pkgdown_2.2.1               ggplot2_4.0.4              
 #> [141] readr_2.2.0                 blob_1.3.0                 
 #> [143] prettyunits_1.2.0           viridisLite_0.4.3          
 #> [145] scales_1.4.0                writexl_2.0.1              
 #> [147] inflection_1.3.7            purrr_1.2.2                
-#> [149] crayon_1.5.3                rlang_1.3.0                
-#> [151] rvest_1.0.5
+#> [149] crayon_1.5.3                rlang_1.3.0
 ```

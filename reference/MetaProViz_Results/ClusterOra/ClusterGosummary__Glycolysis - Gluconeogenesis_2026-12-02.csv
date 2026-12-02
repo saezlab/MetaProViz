@@ -1,0 +1,455 @@
+ID,GeneRatio,BgRatio,RichFactor,FoldEnrichment,zScore,pvalue,p.adjust,qvalue,Metabolites_in_pathway,Count,Metabolites_in_Pathway,percentage_of_Pathway_detected
+Glycolysis / Gluconeogenesis,8/9,11/132,0.7272727272727273,10.666666666666666,9.02370205721813,7.891015249454598e-10,2.3673045748363794e-8,1.0798231393990503e-8,"3-Phospho-D-glycerate/Glycerone phosphate/D-Fructose 1,6-bisphosphate/alpha-D-Glucose/D-Glucose 1-phosphate/D-Glyceraldehyde 3-phosphate/(S)-Lactate/Pyruvate",8,31,25.81
+Biosynthesis of terpenoids and steroids,6/9,15/132,0.4,5.866666666666667,5.39496518655922,5.3068317569264214e-5,7.960247635389632e-4,3.630990149475973e-4,"3-Phospho-D-glycerate/D-Fructose 1,6-bisphosphate/alpha-D-Glucose/D-Glucose 6-phosphate/D-Glyceraldehyde 3-phosphate/Pyruvate",6,98,6.12
+Microbial metabolism in diverse environments,8/9,35/132,0.22857142857142856,3.3523809523809525,4.374819669438183,9.276798927493445e-5,9.276798927493444e-4,4.2315223178040275e-4,"3-Phospho-D-glycerate/Glycerone phosphate/D-Fructose 1,6-bisphosphate/alpha-D-Glucose/D-Glucose 1-phosphate/D-Glyceraldehyde 3-phosphate/(S)-Lactate/Pyruvate",8,1151,0.7
+Carbon fixation by Calvin cycle,5/9,11/132,0.45454545454545453,6.666666666666667,5.289756378369249,1.6004106213786723e-4,0.0012003079660340042,5.475088967874406e-4,"3-Phospho-D-glycerate/Glycerone phosphate/D-Fructose 1,6-bisphosphate/D-Glyceraldehyde 3-phosphate/Pyruvate",5,19,26.32
+Methane metabolism,5/9,12/132,0.4166666666666667,6.111111111111111,5.004027285053247,2.6688935412310717e-4,0.001601336124738643,7.304340218106092e-4,"3-Phospho-D-glycerate/Glycerone phosphate/D-Fructose 1,6-bisphosphate/D-Glyceraldehyde 3-phosphate/Pyruvate",5,87,5.75
+Glucagon signaling pathway,5/9,13/132,0.38461538461538464,5.641025641025641,4.749156816120425,4.2181937750170555e-4,0.0021090968875085276,9.620441943021355e-4,"3-Phospho-D-glycerate/D-Fructose 1,6-bisphosphate/D-Glucose 1-phosphate/(S)-Lactate/Pyruvate",5,25,20
+Biosynthesis of secondary metabolites,9/9,60/132,0.15,2.2,3.3915245870242843,5.82687333491124e-4,0.0024972314292476742,0.0011390880203585884,"3-Phospho-D-glycerate/Glycerone phosphate/D-Fructose 1,6-bisphosphate/alpha-D-Glucose/D-Glucose 1-phosphate/D-Glucose 6-phosphate/D-Glyceraldehyde 3-phosphate/(S)-Lactate/Pyruvate",9,2450,0.37
+Carbon metabolism,6/9,23/132,0.2608695652173913,3.826086956521739,4.0192085028166185,8.943201731328298e-4,0.0033537006492481117,0.0015297581908851037,"3-Phospho-D-glycerate/Glycerone phosphate/D-Fructose 1,6-bisphosphate/alpha-D-Glucose/D-Glyceraldehyde 3-phosphate/Pyruvate",6,113,5.31
+Biosynthesis of phenylpropanoids,5/9,16/132,0.3125,4.583333333333333,4.120240370668074,0.0013158314044788436,0.004386104681596146,0.002000679328447365,"3-Phospho-D-glycerate/D-Fructose 1,6-bisphosphate/alpha-D-Glucose/D-Glyceraldehyde 3-phosphate/Pyruvate",5,106,4.72
+Biosynthesis of alkaloids derived from shikimate pathway,5/9,18/132,0.2777777777777778,4.074074074074074,3.781834347827288,0.002437747876082947,0.0073132436282488415,0.003335865514639823,"3-Phospho-D-glycerate/D-Fructose 1,6-bisphosphate/alpha-D-Glucose/D-Glyceraldehyde 3-phosphate/Pyruvate",5,143,3.5
+Biosynthesis of alkaloids derived from terpenoid and polyketide,4/9,12/132,0.3333333333333333,4.888888888888889,3.8074120647144265,0.003985209915209463,0.010868754314207625,0.004957677406480672,3-Phospho-D-glycerate/alpha-D-Glucose/D-Glyceraldehyde 3-phosphate/Pyruvate,4,48,8.33
+Biosynthesis of alkaloids derived from histidine and purine,4/9,18/132,0.2222222222222222,3.259259259259259,2.7794204243068017,0.020143972579113947,0.04828667493369889,0.022025500846950374,3-Phospho-D-glycerate/alpha-D-Glucose/D-Glyceraldehyde 3-phosphate/Pyruvate,4,35,11.43
+Diabetic cardiomyopathy,3/9,10/132,0.3,4.4,3.013723110905234,0.020924225804602854,0.04828667493369889,0.022025500846950374,D-Glucose 6-phosphate/D-Glyceraldehyde 3-phosphate/Pyruvate,3,32,9.38
+"Biosynthesis of alkaloids derived from ornithine, lysine and nicotinic acid",4/9,19/132,0.21052631578947367,3.087719298245614,2.650415918570073,0.024658542152518358,0.05103165081707403,0.023277595109542543,3-Phospho-D-glycerate/alpha-D-Glucose/D-Glyceraldehyde 3-phosphate/Pyruvate,4,67,5.97
+Biosynthesis of plant secondary metabolites,6/9,41/132,0.14634146341463414,2.1463414634146343,2.3822623125379927,0.025515825408537016,0.05103165081707403,0.023277595109542543,"3-Phospho-D-glycerate/D-Fructose 1,6-bisphosphate/alpha-D-Glucose/D-Glucose 1-phosphate/D-Glyceraldehyde 3-phosphate/Pyruvate",6,141,4.26
+Biosynthesis of plant hormones,4/9,20/132,0.2,2.9333333333333336,2.52939742540713,0.02978237885861672,0.0525571391622648,0.023973431898576928,3-Phospho-D-glycerate/alpha-D-Glucose/D-Glyceraldehyde 3-phosphate/Pyruvate,4,68,5.88
+Central carbon metabolism in cancer,5/9,30/132,0.16666666666666666,2.4444444444444446,2.4253014765684435,0.02832562356718891,0.0525571391622648,0.023973431898576928,"3-Phospho-D-glycerate/D-Fructose 1,6-bisphosphate/D-Glucose 6-phosphate/(S)-Lactate/Pyruvate",5,36,13.89
+Biosynthesis of amino acids,5/9,36/132,0.1388888888888889,2.037037037037037,1.9661391358384224,0.0619502804437337,0.10325046740622283,0.047096704430908666,"3-Phospho-D-glycerate/Glycerone phosphate/D-Fructose 1,6-bisphosphate/D-Glyceraldehyde 3-phosphate/Pyruvate",5,126,3.97
+Glyoxylate and dicarboxylate metabolism,3/9,15/132,0.2,2.9333333333333336,2.143205348085169,0.06603584879619442,0.10426712967820172,0.047560445116372724,3-Phospho-D-glycerate/Glycerone phosphate/Pyruvate,3,63,4.76
+Biosynthesis of various antibiotics,3/9,16/132,0.1875,2.75,2.0122104135820824,0.07831605722436619,0.11747408583654928,0.05358467073246108,3-Phospho-D-glycerate/D-Glucose 6-phosphate/Pyruvate,3,115,2.61
+"Glycine, serine and threonine metabolism",2/9,12/132,0.16666666666666666,2.4444444444444446,1.4141816240367868,0.19041275296734866,0.2720182185247838,0.12407848564288385,3-Phospho-D-glycerate/Pyruvate,2,49,4.08
+Cysteine and methionine metabolism,2/9,14/132,0.14285714285714285,2.0952380952380953,1.1679813342908842,0.2439234394557101,0.3326228719850592,0.15172271353704458,3-Phospho-D-glycerate/Pyruvate,2,71,2.82
+Biosynthesis of cofactors,4/9,46/132,0.08695652173913043,1.2753623188405796,0.6235029997477047,0.3851610259562269,0.5023839468994264,0.2291575898137735,3-Phospho-D-glycerate/D-Glucose 1-phosphate/D-Glyceraldehyde 3-phosphate/Pyruvate,4,329,1.22
+Arginine and proline metabolism,1/9,11/132,0.09090909090909091,1.3333333333333333,0.3111621399040735,0.5547270141320417,0.66567241695845,0.3036400498406966,Pyruvate,1,70,1.43
+Glycerophospholipid metabolism,1/9,11/132,0.09090909090909091,1.3333333333333333,0.3111621399040735,0.5547270141320417,0.66567241695845,0.3036400498406966,Glycerone phosphate,1,56,1.79
+Biosynthesis of various other secondary metabolites,1/9,12/132,0.08333333333333333,1.2222222222222223,0.21756640369796718,0.5878464924197412,0.6782844143304705,0.3093928907472322,Pyruvate,1,61,1.64
+"Alanine, aspartate and glutamate metabolism",1/9,14/132,0.07142857142857142,1.0476190476190477,0.050781797143081876,0.6475914336446105,0.7195460373829006,0.3282139819641301,Pyruvate,1,27,3.7
+2-Oxocarboxylic acid metabolism,1/9,18/132,0.05555555555555555,0.8148148148148148,-0.22782134625465592,0.7445166192412025,0.7445166192412025,0.33960407193458364,Pyruvate,1,144,0.69
+D-Amino acid metabolism,1/9,18/132,0.05555555555555555,0.8148148148148148,-0.22782134625465592,0.7445166192412025,0.7445166192412025,0.33960407193458364,Pyruvate,1,71,1.41
+Metabolic pathways,9/9,127/132,0.07086614173228346,1.0393700787401574,0.614309863514949,0.6985383608269947,0.7445166192412025,0.33960407193458364,"3-Phospho-D-glycerate/Glycerone phosphate/D-Fructose 1,6-bisphosphate/alpha-D-Glucose/D-Glucose 1-phosphate/D-Glucose 6-phosphate/D-Glyceraldehyde 3-phosphate/(S)-Lactate/Pyruvate",9,3259,0.28
+"1,2-Diphenyl substitution family",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+ABC transporters,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,130,0
+AGE-RAGE signaling pathway in diabetic complications,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,8,0
+AMPK signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,19,0
+Acarbose and validamycin biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,36,0
+Acute myeloid leukemia,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Adipocytokine signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,6,0
+Adrenergic signaling in cardiomyocytes,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,6,0
+Aflatoxin biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,27,0
+African trypanosomiasis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,6,0
+Alcoholic liver disease,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,9,0
+Alcoholism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,8,0
+Aldosterone synthesis and secretion,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,19,0
+Aldosterone-regulated sodium reabsorption,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Alzheimer disease,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,12,0
+Amino sugar and nucleotide sugar metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,73,0
+Aminoacyl-tRNA biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,52,0
+Aminobenzoate degradation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,91,0
+Amoebiasis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,10,0
+Amphetamine addiction,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,6,0
+Amyotrophic lateral sclerosis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,7,0
+Angiotensin receptor and endothelin receptor antagonists,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Anthocyanin biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,66,0
+Anti-HIV agents,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Antiarrhythmic drugs,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Anticonvulsants,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Antifolate resistance,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,17,0
+Antifungal agents,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Antineoplastics - agents from natural products,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Antineoplastics - alkylating agents,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Anxiolytics,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Apelin signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Apoptosis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Apoptosis - fly,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Arabinogalactan biosynthesis - Mycobacterium,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,8,0
+Arachidonic acid metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,79,0
+Arginine biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,21,0
+Ascorbate and aldarate metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,57,0
+Asthma,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Atrazine degradation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,26,0
+Autoimmune thyroid disease,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Autophagy - animal,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,6,0
+Autophagy - other,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Autophagy - yeast,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Axon regeneration,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,6,0
+B cell receptor signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Bacterial chemotaxis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,6,0
+Bacterial secretion system,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Basal cell carcinoma,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Benzoate degradation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,77,0
+Benzodiazepine family,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,6,0
+Benzoic acid family,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Benzoxazinoid biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,9,0
+Betalain biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,23,0
+Bile secretion,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,90,0
+Biofilm formation - Escherichia coli,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,6,0
+Biofilm formation - Pseudomonas aeruginosa,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,8,0
+Biofilm formation - Vibrio cholerae,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,8,0
+"Biosynthesis of 12-, 14- and 16-membered macrolides",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,87,0
+Biosynthesis of ansamycins,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,32,0
+Biosynthesis of enediyne antibiotics,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,63,0
+Biosynthesis of nucleotide sugars,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,191,0
+Biosynthesis of siderophore group nonribosomal peptides,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,13,0
+Biosynthesis of type II polyketide backbone,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,24,0
+Biosynthesis of type II polyketide products,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,138,0
+Biosynthesis of unsaturated fatty acids,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,74,0
+Biosynthesis of vancomycin group antibiotics,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,19,0
+Biosynthesis of various alkaloids,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,92,0
+Biosynthesis of various nucleotide sugars,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,110,0
+Biosynthesis of various plant secondary metabolites,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,158,0
+Biosynthesis of various siderophores,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,74,0
+Biotin metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,29,0
+Bisphenol degradation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,25,0
+Brassinosteroid biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,29,0
+Breast cancer,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Butanoate metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,47,0
+C-type lectin receptor signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,8,0
+C5-Branched dibasic acid metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,35,0
+Caffeine metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,22,0
+Calcium signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,9,0
+Caprolactam degradation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,26,0
+Carbapenem biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,35,0
+Carbohydrate digestion and absorption,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,22,0
+Carotenoid biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,128,0
+Catecholamine transferase inhibitors,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Cationic antimicrobial peptide (CAMP) resistance,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,13,0
+Cell cycle - Caulobacter,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Cell cycle - yeast,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Cellular senescence,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Cephalosporins - oral agents,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Cephalosporins - parenteral agents,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Chagas disease,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Chemical carcinogenesis - DNA adducts,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,76,0
+Chemical carcinogenesis - reactive oxygen species,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,49,0
+Chemical carcinogenesis - receptor activation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,28,0
+Chemokine signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Chloroalkane and chloroalkene degradation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,42,0
+Chlorocyclohexane and chlorobenzene degradation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,82,0
+Cholesterol metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,9,0
+Choline metabolism in cancer,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,10,0
+Cholinergic and anticholinergic drugs,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Cholinergic synapse,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,9,0
+Chronic myeloid leukemia,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Circadian entrainment,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Circadian rhythm,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Citrate cycle (TCA cycle),NA,NA,NA,NA,NA,NA,NA,NA,NA,0,20,0
+Clavulanic acid biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,10,0
+Cobalamin transport and metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,14,0
+Cocaine addiction,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,6,0
+Collecting duct acid secretion,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Colorectal cancer,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Complement and coagulation cascades,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,31,0
+Cornified envelope formation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,14,0
+Coronavirus disease,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,7,0
+Cortisol synthesis and secretion,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,10,0
+Cushing syndrome,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,11,0
+"Cutin, suberine and wax biosynthesis",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,27,0
+Cyanoamino acid metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,44,0
+Cytosolic DNA-sensing pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Degradation of aromatic compounds,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,262,0
+Degradation of flavonoids,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,42,0
+Dilated cardiomyopathy,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Dioxin degradation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,65,0
+Diterpenoid biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,119,0
+Dopaminergic synapse,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,9,0
+Drug metabolism - cytochrome P450,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,87,0
+Drug metabolism - other enzymes,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,52,0
+EGFR tyrosine kinase inhibitor resistance,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Efferocytosis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,20,0
+Eicosanoids,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,7,0
+Endocrine and other factor-regulated calcium reabsorption,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Endocrine resistance,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Endocytosis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,6,0
+Endometrial cancer,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Epithelial cell signaling in Helicobacter pylori infection,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Epstein-Barr virus infection,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+ErbB signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Estrogen signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Ether lipid metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,25,0
+Ethylbenzene degradation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,14,0
+Fat digestion and absorption,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,12,0
+Fatty acid biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,58,0
+Fatty acid degradation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,49,0
+Fatty acid elongation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,39,0
+Fatty acid metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,122,0
+Fc epsilon RI signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,10,0
+Fc gamma R-mediated phagosome formation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,7,0
+Ferroptosis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,26,0
+Flavone and flavonol biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,49,0
+Flavonoid biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,73,0
+Fluid shear stress and atherosclerosis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Fluorobenzoate degradation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,32,0
+Focal adhesion,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Folate biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,58,0
+Folate transport and metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,19,0
+FoxO signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Fructose and mannose metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,56,0
+Furfural degradation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,10,0
+GABA-A receptor agonists/antagonists,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+GABAergic synapse,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,6,0
+Galactose metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,48,0
+Gap junction,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,9,0
+Gastric acid secretion,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,6,0
+Gastric cancer,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Glioma,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Glucocorticoid and mineralocorticoid receptor agonists/antagonists,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Glucosinolate metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,69,0
+Glutamatergic synapse,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Glutathione metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,37,0
+Glycerolipid metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,37,0
+Glycosaminoglycan biosynthesis - chondroitin sulfate / dermatan sulfate,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Glycosaminoglycan biosynthesis - heparan sulfate / heparin,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Glycosaminoglycan degradation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Glycosylphosphatidylinositol (GPI)-anchor biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,16,0
+GnRH secretion,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,6,0
+GnRH signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Graft-versus-host disease,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+"Growth hormone synthesis, secretion and action",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+HIF-1 signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,10,0
+HIV protease inhibitors,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+HMG-CoA reductase inhibitors,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Hedgehog signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Hepatitis C,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Hepatocellular carcinoma,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,9,0
+Herpes simplex virus 1 infection,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Histamine H1 receptor antagonists,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Histamine H2/H3 receptor agonists/antagonists,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,10,0
+Histidine metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,49,0
+Hormone signaling,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,18,0
+Human T-cell leukemia virus 1 infection,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Human cytomegalovirus infection,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Human immunodeficiency virus 1 infection,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Human papillomavirus infection,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Huntington disease,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Hypertrophic cardiomyopathy,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Hypnotics,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+IgSF CAM signaling,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Indole alkaloid biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,102,0
+Indole diterpene alkaloid biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,46,0
+Inflammatory mediator regulation of TRP channels,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,32,0
+Influenza A,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Inositol phosphate metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,50,0
+Insect hormone biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,25,0
+Insulin resistance,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,17,0
+Insulin secretion,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,8,0
+Insulin signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Integrated stress response (ISR) signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Intestinal immune network for IgA production,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Isoflavonoid biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,64,0
+Isoquinoline alkaloid biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,130,0
+Kaposi sarcoma-associated herpesvirus infection,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Legionellosis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Leishmaniasis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Leukocyte transendothelial migration,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Limonene degradation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,47,0
+Linoleic acid metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,29,0
+Lipid and atherosclerosis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,11,0
+Lipoarabinomannan (LAM) biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Lipoic acid metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,42,0
+Lipopolysaccharide biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,43,0
+Local analgesics,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,7,0
+Long-term depression,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,6,0
+Long-term potentiation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Longevity regulating pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,7,0
+Longevity regulating pathway - multiple species,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Longevity regulating pathway - worm,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,9,0
+Lysine biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,35,0
+Lysine degradation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,56,0
+Lysosome biogenesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+MAPK signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Malaria,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Mannose type O-glycan biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Measles,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Meiosis - yeast,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Melanogenesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Melanoma,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Metabolism of xenobiotics by cytochrome P450,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,121,0
+Mineral absorption,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,20,0
+Mitophagy - animal,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Monobactam biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,39,0
+Monoterpenoid biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,61,0
+Morphine addiction,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Mucin type O-glycan biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Mycolic acid biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,34,0
+N-Glycan biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,10,0
+N-Methyl-D-aspartic acid (NMDA) receptor antagonists,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+NF-kappa B signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+NOD-like receptor signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Naphthalene degradation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,60,0
+Naphthalene family,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Natural killer cell mediated cytotoxicity,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Necroptosis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,7,0
+"Neomycin, kanamycin and gentamicin biosynthesis",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,81,0
+Neuroactive ligand signaling,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,37,0
+Neuroactive ligand-receptor interaction,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,53,0
+Neuroendocrine signaling pathway of hypothalamus-pituitary axis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,26,0
+Neurotrophin signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Neutrophil extracellular trap formation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,10,0
+Nicotinate and nicotinamide metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,57,0
+Nicotine addiction,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Nicotinic cholinergic receptor antagonists,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Nitrogen cycle,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Nitrogen metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,13,0
+Nitrotoluene degradation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,27,0
+Non-alcoholic fatty liver disease,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Non-small cell lung cancer,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Nonribosomal peptide structures,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,17,0
+Notch signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Novobiocin biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,32,0
+Nucleotide metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,58,0
+Olfactory transduction,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+One carbon pool by folate,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,26,0
+Oocyte meiosis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Opioid analgesics,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Opioid receptor agonists/antagonists,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Osteoclast differentiation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Other carbon fixation pathways,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,42,0
+Ovarian steroidogenesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,24,0
+Oxidative phosphorylation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,8,0
+Oxytocin signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,9,0
+PD-L1 expression and PD-1 checkpoint pathway in cancer,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+PI3K-Akt signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+PPAR signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Pancreatic cancer,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Pancreatic secretion,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,7,0
+Pantothenate and CoA biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,30,0
+"Parathyroid hormone synthesis, secretion and action",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,8,0
+Parkinson disease,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,19,0
+Pathogenic Escherichia coli infection,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Pathways in cancer,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,26,0
+Pathways of neurodegeneration - multiple diseases,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,23,0
+Penicillin and cephalosporin biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,18,0
+Penicillins,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Pentose and glucuronate interconversions,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,61,0
+Pentose phosphate pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,37,0
+Peptidoglycan biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,27,0
+Peroxisome proliferator-activated receptor (PPAR) agonists,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Pertussis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,8,0
+Phagocytosis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Phenazine biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,34,0
+Phenylalanine metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,51,0
+"Phenylalanine, tyrosine and tryptophan biosynthesis",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,35,0
+Phenylpropanoid biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,56,0
+Phosphatidylinositol signaling system,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,28,0
+Phospholipase D signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,10,0
+Phosphonate and phosphinate metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,58,0
+Phosphotransferase system (PTS),NA,NA,NA,NA,NA,NA,NA,NA,NA,0,57,0
+Photosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,8,0
+Phototransduction,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Phototransduction - fly,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,9,0
+"Pinene, camphor and geraniol degradation",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,55,0
+Plant hormone signal transduction,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,13,0
+Platelet activation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,12,0
+Polycyclic aromatic hydrocarbon degradation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,107,0
+Polyketide sugar unit biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,58,0
+Porphyrin metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,146,0
+Potassium channel blocking and opening drugs,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,6,0
+Primary bile acid biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,47,0
+Prion disease,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Prodigiosin biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,18,0
+"Progesterone, androgen and estrogen receptor agonists/antagonists",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Progesterone-mediated oocyte maturation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Prolactin signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,11,0
+Propanoate metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,42,0
+Prostaglandins,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Prostate cancer,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,15,0
+Protein digestion and absorption,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,40,0
+Proteoglycans in cancer,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Proximal tubule bicarbonate reclamation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,9,0
+Purine metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,98,0
+Pyrimidine metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,66,0
+Pyruvate metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,32,0
+Quinolones,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Quorum sensing,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,54,0
+RIG-I-like receptor signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Rap1 signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Ras signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,6,0
+Regulation of actin cytoskeleton,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Regulation of lipolysis in adipocytes,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,13,0
+Relaxin signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Renal cell carcinoma,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Renin secretion,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,12,0
+Renin-angiotensin system,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,11,0
+Renin-angiotensin system inhibitors,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Retinol metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,24,0
+Retrograde endocannabinoid signaling,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,16,0
+Rheumatoid arthritis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Riboflavin metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,24,0
+Rifamycins,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Salivary secretion,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,8,0
+Salmonella infection,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,5,0
+Secondary bile acid biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,36,0
+Selenocompound metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,27,0
+Serotonergic synapse,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,39,0
+Serotonin receptor agonists/antagonists,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Sesquiterpenoid and triterpenoid biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,89,0
+Shigellosis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,12,0
+Small cell lung cancer,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Sphingolipid metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,36,0
+Sphingolipid signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,14,0
+Spinocerebellar ataxia,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Staphylococcus aureus infection,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Starch and sucrose metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,37,0
+Staurosporine biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,48,0
+Steroid biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,57,0
+Steroid degradation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,48,0
+Steroid hormone biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,100,0
+"Stilbenoid, diarylheptanoid and gingerol biosynthesis",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,26,0
+Streptomycin biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,24,0
+Styrene degradation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,24,0
+Sulfonamide derivatives - overview,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Sulfonamide derivatives - sulfa drugs,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Sulfoquinovose metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,39,0
+Sulfur cycle,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,16,0
+Sulfur metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,45,0
+Sulfur relay system,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,11,0
+Synaptic vesicle cycle,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,10,0
+Systemic lupus erythematosus,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+T cell receptor signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+TGF-beta signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Taste transduction,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,28,0
+Taurine and hypotaurine metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,24,0
+Teichoic acid biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,12,0
+Terpenoid backbone biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,47,0
+Tetracycline biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,21,0
+Th1 and Th2 cell differentiation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Th17 cell differentiation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Thermogenesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,21,0
+Thiamine metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,31,0
+Thyroid hormone signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,7,0
+Thyroid hormone synthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,15,0
+Toluene degradation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,47,0
+Toxoplasmosis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+"Tropane, piperidine and pyridine alkaloid biosynthesis",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,77,0
+Tryptophan metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,80,0
+Tuberculosis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,8,0
+Two-component system,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,49,0
+Type I polyketide structures,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,25,0
+Type II diabetes mellitus,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+Tyrosine metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,77,0
+Ubiquinone and other terpenoid-quinone biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,74,0
+VEGF signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+"Valine, leucine and isoleucine biosynthesis",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,23,0
+"Valine, leucine and isoleucine degradation",NA,NA,NA,NA,NA,NA,NA,NA,NA,0,42,0
+Vancomycin resistance,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,24,0
+Vascular smooth muscle contraction,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,13,0
+Vasopressin-regulated water reabsorption,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Vibrio cholerae infection,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Virion - Flavivirus and Alphavirus,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Virion - Hepatitis viruses,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Virion - Human immunodeficiency virus,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+Virion - Orthopoxvirus,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,2,0
+Vitamin B6 metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,29,0
+Vitamin digestion and absorption,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,39,0
+Xylene degradation,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,38,0
+Yersinia infection,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0
+Zeatin biosynthesis,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,39,0
+alpha-Linolenic acid metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,67,0
+beta-Adrenergic receptor agonists/antagonists,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,1,0
+beta-Alanine metabolism,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,32,0
+beta-Lactam resistance,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,3,0
+cAMP signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,19,0
+cGMP-PKG signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,6,0
+mTOR signaling pathway,NA,NA,NA,NA,NA,NA,NA,NA,NA,0,4,0

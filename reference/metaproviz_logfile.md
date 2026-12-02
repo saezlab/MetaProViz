@@ -21,6 +21,6 @@ available.
 
 ``` r
 metaproviz_logfile()
-#> [1] "/__w/MetaProViz/MetaProViz/docs/reference/metaproviz-log/metaproviz-20261006-1447.log"
+#> [1] "/__w/MetaProViz/MetaProViz/docs/reference/metaproviz-log/metaproviz-20261202-1410.log"
 # [1] "path/metaproviz/metaproviz-log/metaproviz-20210309-1642.log"
 ```

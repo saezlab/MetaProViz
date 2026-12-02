@@ -581,11 +581,11 @@ DM_ORA_786M1A_vs_HK2 <- DM_ORA_res[["ClusterGosummary"]]
 
 | GeneRatio | BgRatio | RichFactor | FoldEnrichment | zScore | pvalue | p.adjust | qvalue | Metabolites_in_pathway | Count | Metabolites_in_Pathway | percentage_of_Pathway_detected |
 |:---|:---|---:|---:|---:|---:|---:|---:|:---|---:|---:|---:|
-| 2/14 | 18/130 | 0.1111111 | 1.0317460 | 0.0502165 | 0.6103571 | 0.9360814 | 0.9360814 | L-Alanine/L-Tryptophan | 2 | 144 | 1.39 |
-| 6/14 | 33/130 | 0.1818182 | 1.6883117 | 1.5841129 | 0.1058932 | 0.9360814 | 0.9360814 | Glutathione/Hydroxyproline/L-Alanine/L-Threonine/sn-Glycerol 3-phosphate/Thiamine | 6 | 130 | 4.62 |
-| 1/14 | 14/130 | 0.0714286 | 0.6632653 | -0.4615861 | 0.8148272 | 0.9360814 | 0.9360814 | L-Alanine | 1 | 27 | 3.70 |
-| 3/14 | 19/130 | 0.1578947 | 1.4661654 | 0.7610010 | 0.3343601 | 0.9360814 | 0.9360814 | L-Alanine/L-Threonine/L-Tryptophan | 3 | 52 | 5.77 |
-| 1/14 | 11/130 | 0.0909091 | 0.8441558 | -0.1869577 | 0.7295219 | 0.9360814 | 0.9360814 | Hydroxyproline | 1 | 70 | 1.43 |
+| 2/14 | 18/132 | 0.1111111 | 1.0476190 | 0.0745973 | 0.6009578 | 0.9414465 | 0.9414465 | L-Alanine/L-Tryptophan | 2 | 144 | 1.39 |
+| 6/14 | 33/132 | 0.1818182 | 1.7142857 | 1.6258108 | 0.0993031 | 0.9414465 | 0.9414465 | Glutathione/Hydroxyproline/L-Alanine/L-Threonine/sn-Glycerol 3-phosphate/Thiamine | 6 | 130 | 4.62 |
+| 1/14 | 14/132 | 0.0714286 | 0.6734694 | -0.4434101 | 0.8094552 | 0.9414465 | 0.9414465 | L-Alanine | 1 | 27 | 3.70 |
+| 3/14 | 19/132 | 0.1578947 | 1.4887218 | 0.7900561 | 0.3248350 | 0.9414465 | 0.9414465 | L-Alanine/L-Threonine/L-Tryptophan | 3 | 52 | 5.77 |
+| 1/14 | 11/132 | 0.0909091 | 0.8571429 | -0.1698104 | 0.7235403 | 0.9414465 | 0.9414465 | Hydroxyproline | 1 | 70 | 1.43 |
 
 Preview of the ORA results for the comparison of 786-M1A versus HK2
 cells. {.table .lightable-classic
@@ -621,7 +621,7 @@ viz_volcano(plot_types="PEA",
                         select_label = NULL)
 ```
 
-![](quick-start_files/figure-html/volcano_pea-1.png)![](quick-start_files/figure-html/volcano_pea-2.png)
+![](quick-start_files/figure-html/volcano_pea-1.png)![](quick-start_files/figure-html/volcano_pea-2.png)![](quick-start_files/figure-html/volcano_pea-3.png)
 
 ## Metabolite Clustering Analysis
 
@@ -1020,13 +1020,13 @@ data](https://saezlab.github.io/MetaProViz/articles/pkgdown/standard-metabolomic
 
 ## Session information
 
-    #> R version 4.6.1 (2026-06-24)
+    #> R version 4.6.2 (2026-10-29)
     #> Platform: x86_64-pc-linux-gnu
-    #> Running under: Ubuntu 24.04.4 LTS
+    #> Running under: Ubuntu 26.04.1 LTS
     #> 
     #> Matrix products: default
     #> BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
-    #> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+    #> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
     #> 
     #> locale:
     #>  [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C               LC_TIME=en_US.UTF-8        LC_COLLATE=en_US.UTF-8    
@@ -1040,47 +1040,47 @@ data](https://saezlab.github.io/MetaProViz/articles/pkgdown/standard-metabolomic
     #> [1] stats     graphics  grDevices utils     datasets  methods   base     
     #> 
     #> other attached packages:
-    #> [1] tibble_3.3.1      ggfortify_0.4.24  ggplot2_4.0.3     rlang_1.3.0       dplyr_1.2.1       magrittr_2.0.5   
-    #> [7] MetaProViz_4.99.0 BiocStyle_2.40.0 
+    #> [1] tibble_3.3.1     ggfortify_0.4.25 ggplot2_4.0.4    rlang_1.3.0      dplyr_1.2.1      magrittr_2.0.5  
+    #> [7] MetaProViz_5.1.0 BiocStyle_2.42.0
     #> 
     #> loaded via a namespace (and not attached):
     #>   [1] RColorBrewer_1.1-3          rstudioapi_0.19.0           jsonlite_2.0.0              ggbeeswarm_0.7.3           
     #>   [5] farver_2.1.2                rmarkdown_2.32              fs_2.1.0                    ragg_1.5.2                 
     #>   [9] vctrs_0.7.3                 memoise_2.0.1               rstatix_1.1.0               htmltools_0.5.9            
-    #>  [13] S4Arrays_1.12.1             progress_1.2.3              curl_8.0.0                  ComplexUpset_1.3.3         
-    #>  [17] decoupleR_2.17.0            broom_1.0.13                cellranger_1.1.0            SparseArray_1.12.3         
-    #>  [21] Formula_1.2-6               sass_0.4.10                 parallelly_1.48.0           bslib_0.12.0               
+    #>  [13] S4Arrays_1.14.0             progress_1.2.3              curl_8.2.0                  ComplexUpset_1.3.3         
+    #>  [17] decoupleR_2.20.0            broom_1.0.13                cellranger_1.1.0            SparseArray_1.13.5         
+    #>  [21] Formula_1.2-6               sass_0.5.0                  parallelly_1.50.0           bslib_0.12.0               
     #>  [25] htmlwidgets_1.6.4           desc_1.4.3                  plyr_1.8.9                  httr2_1.3.0                
     #>  [29] lubridate_1.9.5             cachem_1.1.0                igraph_2.3.4                lifecycle_1.0.5            
     #>  [33] pkgconfig_2.0.3             Matrix_1.7-6                R6_2.6.1                    fastmap_1.2.0              
-    #>  [37] MatrixGenerics_1.24.0       digest_0.6.39               colorspace_2.1-3            patchwork_1.3.2            
-    #>  [41] S4Vectors_0.50.3            textshaping_1.0.5           GenomicRanges_1.64.0        RSQLite_3.53.3             
-    #>  [45] ggpubr_1.0.0                labeling_0.4.3              timechange_0.4.0            polyclip_1.10-7            
-    #>  [49] httr_1.4.9                  abind_1.4-8                 compiler_4.6.1              bit64_4.8.6                
-    #>  [53] withr_3.0.3                 S7_0.2.2                    backports_1.5.1             BiocParallel_1.46.0        
-    #>  [57] viridis_0.6.5               carData_3.0-6               DBI_1.3.0                   logger_0.4.3               
-    #>  [61] OmnipathR_4.1.0             ggforce_0.5.0               R.utils_2.13.0              ggsignif_0.6.4             
-    #>  [65] cosmosR_1.20.0              MASS_7.3-66                 rappdirs_0.3.4              DelayedArray_0.38.2        
-    #>  [69] sessioninfo_1.2.4           scatterplot3d_0.3-45        gtools_3.9.5                tools_4.6.1                
-    #>  [73] vipor_0.4.7                 otel_0.2.0                  beeswarm_0.4.0              zip_3.0.2                  
-    #>  [77] R.oo_1.27.1                 glue_1.8.1                  grid_4.6.1                  checkmate_2.3.4            
+    #>  [37] MatrixGenerics_1.26.0       digest_0.6.39               colorspace_2.1-4            patchwork_1.3.2            
+    #>  [41] S4Vectors_0.52.0            textshaping_1.1.0           GenomicRanges_1.66.0        RSQLite_3.54.1             
+    #>  [45] ggpubr_1.0.0                labeling_0.4.3              filelock_1.0.3              timechange_0.4.0           
+    #>  [49] polyclip_1.10-7             abind_1.4-8                 compiler_4.6.2              bit64_4.8.6                
+    #>  [53] withr_3.0.3                 S7_1.0.0                    backports_1.5.1             BiocParallel_1.48.0        
+    #>  [57] viridis_0.6.5               carData_3.0-6               DBI_1.4.0                   logger_0.4.3               
+    #>  [61] OmnipathR_4.1.7             ggforce_0.6.0               R.utils_2.13.0              ggsignif_0.6.4             
+    #>  [65] cosmosR_1.22.0              MASS_7.3-66                 rappdirs_0.3.4              DelayedArray_0.40.0        
+    #>  [69] sessioninfo_1.2.4           scatterplot3d_0.3-45        gtools_3.9.5                tools_4.6.2                
+    #>  [73] vipor_0.4.7                 otel_0.3.0                  beeswarm_0.4.0              zip_3.0.2                  
+    #>  [77] R.oo_1.27.1                 glue_1.8.1                  grid_4.6.2                  checkmate_2.3.4            
     #>  [81] reshape2_1.4.5              generics_0.1.4              gtable_0.3.6                tzdb_0.5.0                 
     #>  [85] R.methodsS3_1.8.2           tidyr_1.3.2                 hms_1.1.4                   tidygraph_1.3.1            
-    #>  [89] xml2_1.6.0                  car_3.1-5                   XVector_0.52.0              BiocGenerics_0.58.1        
+    #>  [89] xml2_1.6.0                  car_3.1-5                   XVector_0.54.0              BiocGenerics_0.60.0        
     #>  [93] ggrepel_0.9.8               pillar_1.11.1               stringr_1.6.0               vroom_1.7.1                
-    #>  [97] limma_3.68.5                later_1.4.8                 splines_4.6.1               tweenr_2.0.3               
-    #> [101] lattice_0.22-9              bit_4.6.0                   tidyselect_1.2.1            knitr_1.52                 
-    #> [105] gridExtra_2.3.1             bookdown_0.48               IRanges_2.46.0              Seqinfo_1.2.0              
-    #> [109] SummarizedExperiment_1.42.0 svglite_2.2.2               stats4_4.6.1                xfun_0.61                  
-    #> [113] graphlayouts_1.2.5          Biobase_2.72.0              statmod_1.5.2               factoextra_2.2.0           
+    #>  [97] limma_4.0.0                 later_1.4.8                 splines_4.6.2               tweenr_2.0.3               
+    #> [101] lattice_0.23-1              bit_4.6.0                   tidyselect_1.2.1            knitr_1.52                 
+    #> [105] gridExtra_2.3.1             bookdown_0.48               IRanges_2.48.0              Seqinfo_1.4.0              
+    #> [109] SummarizedExperiment_1.44.0 svglite_2.2.2               stats4_4.6.2                xfun_0.63                  
+    #> [113] graphlayouts_1.3.0          Biobase_2.74.0              statmod_1.5.2               factoextra_2.2.0           
     #> [117] matrixStats_1.5.0           pheatmap_1.0.13             stringi_1.8.9               yaml_2.3.12                
-    #> [121] kableExtra_1.4.1            evaluate_1.0.5              codetools_0.2-20            tcltk_4.6.1                
-    #> [125] ggraph_2.2.2                qvalue_2.44.0               hash_2.2.6.4                BiocManager_1.30.27        
-    #> [129] Polychrome_1.6.2            cli_3.6.6                   systemfonts_1.3.2           jquerylib_0.1.4            
-    #> [133] EnhancedVolcano_1.31.0      Rcpp_1.1.2                  readxl_1.5.0.1              XML_3.99-0.25              
-    #> [137] parallel_4.6.1              pkgdown_2.2.1               readr_2.2.0                 blob_1.3.0                 
+    #> [121] kableExtra_1.4.1            evaluate_1.0.5              codetools_0.2-20            tcltk_4.6.2                
+    #> [125] ggraph_2.2.2                qvalue_2.46.0               hash_2.2.6.4                BiocManager_1.30.27        
+    #> [129] Polychrome_1.6.2            cli_3.6.6                   systemfonts_1.3.4           jquerylib_0.1.4            
+    #> [133] EnhancedVolcano_1.31.0      Rcpp_1.1.2                  readxl_1.6.0                XML_3.99-0.25              
+    #> [137] parallel_4.6.2              pkgdown_2.2.1               readr_2.2.0                 blob_1.3.0                 
     #> [141] prettyunits_1.2.0           viridisLite_0.4.3           scales_1.4.0                writexl_2.0.1              
-    #> [145] inflection_1.3.7            purrr_1.2.2                 crayon_1.5.3                rvest_1.0.5
+    #> [145] inflection_1.3.7            purrr_1.2.2                 crayon_1.5.3
 
 ## Bibliography
 
