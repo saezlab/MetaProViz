@@ -29,7 +29,7 @@ jobs:
       matrix:
         config:
           - {os: macos-latest, r: 'release'}   # macOS latest with R release
-          - {os: ubuntu-latest, r: 'release'}   # Ubuntu latest with R release
+          - {os: ubuntu-24.04, r: 'release'}  # Ubuntu 24.04, because ubuntu-latest has errors
           - {os: windows-latest, r: 'release'}  # Windows latest with R release
 
     # Set environment variables for authentication and R package source retention
@@ -68,8 +68,9 @@ jobs:
       # - libmagick++-dev: magick (suggested; crops plots in the pkgdown
       #   vignettes) (SystemRequirements: ImageMagick++)
       - name: Install system dependencies (Ubuntu)
-        if: ${{ matrix.config.os == 'ubuntu-latest' }}
+        if: startsWith(matrix.config.os, 'ubuntu-')
         run: |
+          sudo apt-get update
           sudo apt-get install -y libglpk40 libcurl4-openssl-dev libuv1-dev \
             libpng-dev libfreetype6-dev libfontconfig1-dev libharfbuzz-dev \
             libfribidi-dev libtiff-dev libjpeg-dev libwebp-dev libmagick++-dev
