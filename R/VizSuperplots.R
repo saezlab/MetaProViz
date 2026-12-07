@@ -46,7 +46,9 @@
 #'     to order the Conditions in the way they should be displayed on the
 #'     x-axis of the plot. \strong{Default = NULL}
 #' @param stat_comparison List of numeric vectors containing Condition pairs to
-#'     compare based on the order of the plot_conditions vector. \strong{Default = NULL}
+#'     compare based on the order of the plot_conditions vector. Brackets and the
+#'     statistics caption are only shown for these pairs. If NULL, none are drawn.
+#'     \strong{Default = NULL}
 #' @param pval \emph{Optional: } String which contains an abbreviation of the selected
 #'     test to calculate p.value. For one-vs-one comparisons choose t.test or
 #'     wilcox.test , for one-vs-all or all-vs-all comparison choose aov
@@ -435,17 +437,13 @@ viz_superplot <- function(
     if (pval == "t.test" | pval == "wilcox.test") {
         # One vs. One comparison: t-test
         if (!is.null(stat_comparison)) {
-            Plot <- Plot+ stat_compare_means(comparisons = stat_comparison,
-            label = "p.format", method = pval, hide.ns = TRUE,
-            position = position_dodge(0.9), vjust = 0.25, show.legend = FALSE)
-        } else {
-        comparison <- unique(plotdata$Conditions)
-        Plot <- Plot+ stat_compare_means(comparisons = comparison,
-            label = "p.format", method = pval, hide.ns = TRUE,
-            position = position_dodge(0.9), vjust = 0.25, show.legend = FALSE)
-
+            df_merge <- do.call(rbind, lapply(stat_comparison, function(comp) {
+                groups <- if (is.character(comp)) comp else levels(plotdata$Conditions)[comp]
+                values <- lapply(groups, function(g) plotdata$Intensity[plotdata$Conditions == g])
+                data.frame(group1 = groups[1], group2 = groups[2], p.adj = do.call(pval, values)$p.value)
+            }))
+            caption <- paste("p.val using pairwise ", pval)
         }
-        Plot <- Plot +labs(caption = paste("p.val using pairwise ", pval))
         } else {
         # All-vs-All comparisons table:
         conditions <- metadata_sample$Conditions
@@ -484,15 +482,7 @@ viz_superplot <- function(
                 sep = "_vs_",
                 remove = FALSE
             )
-        df$p.adj <- round(map_dbl(STAT_C1vC2, ~ .x$p.adj), 5)
-
-        # Add the 'res' column by repeating 'position' to match the number of rows
-        position <- c(max(dataMeans$Intensity + 2*dataMeans$sd),
-                        max(dataMeans$Intensity + 2*dataMeans$sd)+0.04* max(dataMeans$Intensity + 2*dataMeans$sd),
-                        max(dataMeans$Intensity + 2*dataMeans$sd)+0.08* max(dataMeans$Intensity + 2*dataMeans$sd))
-
-        df %<>%
-        mutate(y.position = rep(position, length.out = n()))
+        df$p.adj <- signif(map_dbl(STAT_C1vC2, ~ .x$p.adj), 3)
 
         # select stats based on comparison_table
         if (!is.null(stat_comparison)) {
@@ -530,21 +520,34 @@ viz_superplot <- function(
                     ) %>%
                 column_to_rownames("entry")
             }
-        } else {
-            df_merge <- df[, -2] %>%
-            column_to_rownames("comparisons")
-            }
 
-
-        # add stats to plot
-        if (plot_type == "Bar") {
-            # http://rpkgs.datanovia.com/ggpubr/reference/stat_pvalue_manual.html
-            Plot <- Plot +stat_pvalue_manual(df_merge, hide.ns = FALSE, size = 3, tip.length = 0.01, step.increase = 0.05)
-        } else {
-            # http://rpkgs.datanovia.com/ggpubr/reference/stat_pvalue_manual.html
-            Plot <- Plot +stat_pvalue_manual(df_merge, hide.ns = FALSE, size = 3, tip.length = 0.01, step.increase = 0.01)
+            caption <- paste("p.adj using ", pval, "and", padj)
         }
-        Plot <- Plot +labs(caption = paste("p.adj using ", pval, "and", padj))
+    }
+
+    if (!is.null(stat_comparison)) {
+        # Brackets go just above the highest point; the axis ticks stay as without brackets
+        panel <- ggplot2::ggplot_build(Plot)$layout$panel_params[[1]]
+        y_range <- panel$y.range
+        x1 <- match(df_merge$group1, levels(plotdata$Conditions))
+        x2 <- match(df_merge$group2, levels(plotdata$Conditions))
+        df_merge <- df_merge[order(abs(x2 - x1), pmin(x1, x2)), ]  # short brackets lowest
+        step <- 0.08 * diff(y_range)  # space between brackets
+        df_merge$y.position <- y_range[2] + step * (seq_len(nrow(df_merge)) - 0.5)
+        df_merge$label <- formatC(df_merge$p.adj, digits = 3, format = "g")  # 3 significant digits
+
+        Plot <- Plot +
+            stat_pvalue_manual(df_merge, label = "label", hide.ns = FALSE, size = 3, tip.length = 0.01) +
+            ggplot2::scale_y_continuous(breaks = as.numeric(stats::na.omit(panel$y$breaks))) +
+            ggplot2::coord_cartesian(
+                xlim = panel$x.range,  # keep the gap next to the y-axis
+                ylim = c(y_range[1], y_range[2] + step * (nrow(df_merge) + 0.3)),
+                expand = FALSE,
+                clip = "off"
+            ) +
+            ggplot2::annotate("segment", x = -Inf, xend = -Inf, y = -Inf, yend = y_range[2])
+        theme <- theme + ggplot2::theme(axis.line.y = ggplot2::element_blank())
+        Plot <- Plot +labs(caption = caption)
     }
 
     Plot <- Plot + theme+ labs(title = plot_name,

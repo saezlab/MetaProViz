@@ -54,7 +54,9 @@ to order the Conditions in the way they should be displayed on the
 x-axis of the plot. \strong{Default = NULL}}
 
 \item{stat_comparison}{List of numeric vectors containing Condition pairs to
-compare based on the order of the plot_conditions vector. \strong{Default = NULL}}
+compare based on the order of the plot_conditions vector. Brackets and the
+statistics caption are only shown for these pairs. If NULL, none are drawn.
+\strong{Default = NULL}}
 
 \item{pval}{\emph{Optional: } String which contains an abbreviation of the selected
 test to calculate p.value. For one-vs-one comparisons choose t.test or
