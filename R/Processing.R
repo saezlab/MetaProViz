@@ -2431,18 +2431,26 @@ outlier_detection <- function(
         # draw the horizontal lines corresponding to the LCL,UCL
         HotellingT2plot <- HotellingT2plot +
             geom_hline(
-                aes(yintercept = limits[, 1]),
+                aes(yintercept = LCL),  # each plot keeps its own limits
                 color = "black",
                 data = limits,
                 show.legend = FALSE
             ) +
             geom_hline(
-                aes(yintercept = limits[, 2], linetype = "UCL"),
+                aes(yintercept = UCL, linetype = "UCL"),
                 color = "red",
                 data = limits,
                 show.legend = TRUE
-            ) +
-            scale_y_continuous(breaks = sort(c(ggplot_build(HotellingT2plot)$layout$panel_ranges[[1]]$y.major_source, c(limits[, 1], limits[, 2]))))
+            )
+
+        # y-axis numbers, including 0 and the red line
+        y_panel <- ggplot_build(HotellingT2plot)$layout$panel_params[[1]]
+        y_ticks <- as.numeric(stats::na.omit(y_panel$y$breaks))
+        y_ticks <- y_ticks[abs(y_ticks - limits$UCL) > 0.05 * diff(y_panel$y.range)]  # no overlap with UCL
+        y_ticks <- sort(unique(c(y_ticks, limits$LCL, limits$UCL)))
+        y_labels <- ifelse(y_ticks == limits$UCL, sprintf("%.3f", y_ticks), as.character(round(y_ticks, 3)))
+        HotellingT2plot <- HotellingT2plot +
+            scale_y_continuous(breaks = y_ticks, labels = y_labels)
 
         HotellingT2plot <- HotellingT2plot +
             theme_classic()+
