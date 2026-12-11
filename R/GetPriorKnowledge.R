@@ -70,9 +70,9 @@ get_exclusion_metabolites <- function() {
     seed_df <- rbind(
         data.frame(  ## KEGG ions
             seed_id = c(
-                "C00076", "C00238", "C01330", "C00080", "C00698", 
-                "C00162", "C00704", "C00001", "C00011", "C00070", 
-                "C14818", "C00038", "C00291", "C01342"
+                "C00076", "C00238", "C01330", "C00080", "C00698",
+                "C00704", "C00001", "C00011", "C00070", "C14818",
+                "C00038", "C00291", "C01342"
             ),
             class = "ions",
             seed_type = "KEGG",
